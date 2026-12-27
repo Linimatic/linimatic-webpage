@@ -107,6 +107,7 @@
     "headline2": "in",
     "headlineAccent": "zinc",
     "tagline": "Precise, efficient and economical",
+    "slogan": "The best for the most complicated",
     "description": "Linimatic A/S combines many years of experience with modern, automated production of high-pressure die-cast zinc components. Automation, robots and efficient process control enable us to deliver high quality at competitive prices – produced in Denmark. We help customers with parts where precision, function, finish and consistent quality are critical. With deep technical expertise and close dialogue from idea to finished part, we create solutions that last – even when the requirements are complex.",
     "heroImageAlt": "Precision zinc die-casting mold with brass fittings",
     "heroImageAlt2": "Two generations of Linimatic employees discussing a zinc die-cast component on the factory floor",
@@ -251,7 +252,6 @@
     "responsePromise": "Response within 24\u00a0hours"
   },
   "footer": {
-    "logoAlt": "Linimatic \u2014 Innovative Die Casting",
     "brandDescription": "Denmark\u2019s largest dedicated zinc die-casting foundry. Precision zamak components \u2014 manufactured in Denmark, from prototype to series production.",
     "linkedInAriaLabel": "Linimatic on LinkedIn",
     "servicesHeading": "Services",

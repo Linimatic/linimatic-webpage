@@ -5,6 +5,7 @@ import {getTranslations, setRequestLocale} from 'next-intl/server';
 import {Link, routing} from '@/i18n/routing';
 import {buildMetadata, type Locale} from '@/lib/seo';
 import {HeroImageFader} from '@/components/HeroImageFader';
+import {Slogan} from '@/components/Slogan';
 import {TestimonialFader} from '@/components/TestimonialFader';
 
 /** Images/video that crossfade in the hero slot. Add more entries here to include them in the rotation. */
@@ -133,7 +134,10 @@ export default async function Home({params}: {params: Promise<{locale: string}>}
               </h1>
             </div>
             <div className="animate-fade-up delay-2 lg:-mr-16 xl:-mr-20 lg:col-start-2 lg:row-start-1 lg:row-span-2">
-              <div className="relative aspect-[4/3] lg:aspect-square">
+              {/* From lg the image slot is 5:4 rather than square, so slogan + image together
+                  stay as tall as the text column and the hero does not grow. */}
+              <Slogan className="mb-6 h-16 sm:h-20 lg:h-24 xl:h-28" />
+              <div className="relative aspect-[4/3] lg:aspect-[5/4]">
                 <HeroImageFader items={heroItems.map((item) => ({ ...item, alt: t(item.altKey) }))} />
               </div>
             </div>

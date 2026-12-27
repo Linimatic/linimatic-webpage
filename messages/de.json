@@ -107,6 +107,7 @@
     "headline2": "aus",
     "headlineAccent": "Zink",
     "tagline": "Präzise, effizient und wirtschaftlich",
+    "slogan": "Die Besten für das Schwierigste",
     "description": "Linimatic A/S verbindet langjährige Erfahrung mit moderner, automatisierter Produktion von Zinkdruckgussteilen. Automatisierung, Roboter und effiziente Prozesssteuerung ermöglichen es uns, hohe Qualität zu wettbewerbsfähigen Preisen zu liefern – produziert in Dänemark. Wir unterstützen Kunden bei Teilen, bei denen Präzision, Funktion, Finish und gleichbleibende Qualität entscheidend sind. Mit hohem technischem Know-how und engem Dialog von der Idee bis zum fertigen Teil schaffen wir Lösungen, die halten – auch wenn die Anforderungen komplex sind.",
     "heroImageAlt": "Präzisions-Zinkdruckgussform mit Messinganschlüssen",
     "heroImageAlt2": "Zwei Generationen von Linimatic-Mitarbeitern besprechen ein Zinkdruckgussteil in der Produktion",
@@ -254,7 +255,6 @@
     "responsePromise": "Antwort innerhalb von 24\u00a0Stunden"
   },
   "footer": {
-    "logoAlt": "Linimatic — Innovativer Zinkdruckguss",
     "brandDescription": "Dänemarks größte spezialisierte Zinkdruckgießerei. Präzisions-Zamak-Bauteile \u2014 gefertigt in Dänemark, vom Prototyp bis zur Serienproduktion.",
     "linkedInAriaLabel": "Linimatic auf LinkedIn",
     "servicesHeading": "Leistungen",

@@ -3,7 +3,7 @@ import { useLocale, useTranslations } from "next-intl";
 import type { Locale } from "@/lib/seo";
 
 /** Natural width of public/images/brand/slogan-<locale>.svg; all three are 150 high. */
-const widths: Record<Locale, number> = { da: 425, en: 657, de: 537 };
+const widths: Record<Locale, number> = { da: 425, en: 558, de: 537 };
 
 /** The company slogan as artwork (Gill Sans outlines, dark ink). Set the height through
     className; add `brightness-0 invert` for a white version on dark backgrounds.

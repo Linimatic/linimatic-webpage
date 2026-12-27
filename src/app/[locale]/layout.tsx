@@ -163,11 +163,12 @@ export default async function LocaleLayout({
   const t = await getTranslations({ locale, namespace: "meta" });
 
   return (
-    <html lang={locale} className="scroll-smooth">
+    <html
+      lang={locale}
+      className={`${instrumentSans.variable} ${sourceSans.variable} ${jetbrainsMono.variable} scroll-smooth`}
+    >
       <head>{selectionBridgeSource ? <script dangerouslySetInnerHTML={{ __html: selectionBridgeSource }} /> : null}</head>
-      <body
-        className={`${instrumentSans.variable} ${sourceSans.variable} ${jetbrainsMono.variable} antialiased`}
-      >
+      <body className="antialiased">
         <NextIntlClientProvider messages={messages}>
           <JsonLd data={organizationSchema(t("home.description"))} />
           <Header />

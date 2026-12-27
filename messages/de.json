@@ -127,7 +127,7 @@
   },
   "valueChain": {
     "eyebrow": "Ein Ansprechpartner. Eine Verantwortung.",
-    "heading": "Von der Konstruktion bis zum ersten Produktionsauftrag",
+    "heading": "Von der Konstruktion bis zum ersten Produktions\u00ADauftrag",
     "description": "Wir begleiten Ihr Projekt auf dem gesamten Weg – von der Konstruktionsoptimierung und dem Werkzeugdesign über den Probeguss und die Freigabe bis zum ersten Produktionsauftrag. Werden Teile der Arbeit bei einem Unterlieferanten ausgeführt, z. B. die Oberflächenbehandlung, koordinieren und steuern wir dies als Teil des Gesamtprozesses.",
     "steps": [
       {
@@ -1117,6 +1117,7 @@
     },
     "postProcessing": {
       "title": "CNC-Nachbearbeitung",
+      "heading": "CNC-Nach\u00ADbearbeitung",
       "metaDescription": "CNC-Fräsen, Bohren und Gewinde an Zinkdruckgussteilen im eigenen Bearbeitungszentrum — vom Guss bis zum fertigen, geprüften Teil im selben Haus.",
       "eyebrow": "Hauseigene CNC-Bearbeitung seit über 20 Jahren",
       "overview": "Auch wenn sich sehr enge Toleranzen direkt im Druckgussprozess erreichen lassen, erfordern manche Teile eine Nachbearbeitung, um die gewünschte Toleranz an Flächen, Bohrungen und gefrästen Gewinden zu erreichen. Deshalb ist die CNC-Bearbeitung seit über 20 Jahren einer unserer hauseigenen Prozesse: Die Teile gehen vom Guss zum fertigen, geprüften Teil, ohne das Gebäude zu verlassen — und ohne externe Lieferanten dazwischen. Unser Bearbeitungszentrum übernimmt Fräsen, Bohren, Gewindeschneiden und Gewindefräsen — alles unter demselben Dach wie der Guss.",
@@ -1144,7 +1145,7 @@
       "specsNote": "",
       "specs": [
         { "label": "Operationen", "value": "Fr\u00e4sen / Bohren / Gewinde" },
-        { "label": "Entgraten", "value": "Nach Oberflächenanforderung" },
+        { "label": "Entgraten", "value": "Nach Oberflächen\u00ADanforderung" },
         { "label": "Gusstoleranz", "value": "\u00b10,05\u2009mm" },
         { "label": "Erfahrung", "value": "20+ Jahre hauseigene CNC" },
         { "label": "Standort", "value": "Selbes Geb\u00e4ude wie Gie\u00dferei" },
@@ -1180,6 +1181,7 @@
     },
     "surfaceTreatment": {
       "title": "Oberfl\u00e4chenbehandlung & Beschichtung",
+      "heading": "Oberflächen\u00ADbehandlung & Beschichtung",
       "metaDescription": "Chrom, Pulverbeschichtung, PVD, Passivierung und mehr für Zinkdruckgussteile — von erfahrenen Spezialisten, mit Linimatic als einzigem Ansprechpartner.",
       "eyebrow": "Das Finish, das das Produkt definiert",
       "overview": "Zink eignet sich gut für eine Vielzahl von Oberflächenbehandlungen, bei denen sich Funktion, Haltbarkeit und optisches Erscheinungsbild an das fertige Produkt anpassen lassen. Bei Linimatic arbeiten wir mit erfahrenen Spezialisten für Oberflächenbehandlung in Dänemark und im Ausland zusammen, sodass wir Lösungen anbieten können, die Ihren Anforderungen an Finish, Korrosionsschutz und Anwendung entsprechen.\n\nEine Oberflächenbehandlung kann Zinkteilen ein starkes optisches Erscheinungsbild verleihen, die Widerstandsfähigkeit erhöhen und vor Korrosion schützen. Das macht druckgegossene, oberflächenbehandelte Zinkteile für viele verschiedene Branchen geeignet, unter anderem Industrie, technische Komponenten, Möbelindustrie, Interieur, Design und Bauindustrie.",

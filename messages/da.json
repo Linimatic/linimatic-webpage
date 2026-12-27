@@ -1045,6 +1045,7 @@
     },
     "dieCasting": {
       "title": "Højtryksstøbning",
+      "heading": "Højtryks\u00ADstøbning",
       "metaDescription": "Højtryksstøbning af zink i Helsinge: 9 robotiserede støbeceller, emner fra 1 gram til 4 kilo og tolerancer ned til ±0,05 mm direkte fra formen.",
       "eyebrow": "Danmarks største zinkstøberi",
       "overview": "Højtryksstøbning er kernen i alt, hvad vi laver. I støberiet i Helsinge kører 9 robotiserede støbeceller døgnet rundt og producerer zinkemner fra 1 gram til 4 kilo — fra små præcisionsdele til store, komplekse emner. Processen overvåges løbende, så kvaliteten er den samme fra første til sidste skud. Med tolerancer ned til \u00b10,05\u2009mm direkte fra formen kan mange emner bruges helt uden efterbearbejdning. Det gør os til Danmarks største dedikerede zinktrykstøberi — og til det naturlige valg, når emnet er svært, og kravene er høje.",
@@ -1116,6 +1117,7 @@
     },
     "postProcessing": {
       "title": "CNC-efterbearbejdning",
+      "heading": "CNC-efter\u00ADbearbejdning",
       "metaDescription": "CNC-fræsning, boring og gevind på zinkstøbte emner i vores eget bearbejdningscenter — fra støbning til færdigt, kontrolleret emne i samme hus.",
       "eyebrow": "Intern CNC-bearbejdning i over 20 år",
       "overview": "Selv om der er store muligheder for at støbe meget skrappe tolerancer direkte i selve støbeprocessen, kræver nogle emner efterbearbejdning for at opnå den ønskede tolerance på flader, i huller og med fræst gevind. Derfor har CNC-bearbejdning i mere end 20 år været en af vores interne processer: Emnerne går fra støbning til færdigt, kontrolleret emne uden at forlade huset — og uden eksterne leverandører undervejs. Vores bearbejdningscenter håndterer fræsning, boring, gevindskæring og gevindfræsning — alt under samme tag som støbningen.",
@@ -1181,6 +1183,7 @@
     },
     "surfaceTreatment": {
       "title": "Overfladebehandling & coating",
+      "heading": "Overflade\u00ADbehandling & coating",
       "metaDescription": "Krom, pulvermaling, PVD, passivering og meget mere på trykstøbte zinkemner — udført af erfarne specialister, med Linimatic som din ene kontakt.",
       "eyebrow": "Finishen der definerer produktet",
       "overview": "Zink egner sig godt til en lang række overfladebehandlinger, hvor både funktion, holdbarhed og visuelt udtryk kan tilpasses det færdige produkt. Hos Linimatic samarbejder vi med erfarne specialister inden for overfladebehandling i både Danmark og udlandet, så vi kan tilbyde løsninger, der matcher Jeres krav til finish, korrosionsbeskyttelse og anvendelse.\n\nOverfladebehandling kan give zinkemner et stærkt visuelt udtryk, øge modstandsdygtigheden og beskytte mod korrosion. Det gør højtryksstøbte overfladebehandlede zinkemner velegnede til mange forskellige segmenter, blandt andet industri, tekniske komponenter, møbelindustri, interiør, design, bygnings industri.",

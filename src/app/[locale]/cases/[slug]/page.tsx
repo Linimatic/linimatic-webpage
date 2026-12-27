@@ -156,7 +156,7 @@ export default async function CaseDetailPage({
                   {industry}
                 </span>
               </div>
-              <h1 className="text-4xl sm:text-5xl lg:text-6xl font-bold text-zinc-900 tracking-[-0.02em] leading-[1.05] font-[family-name:var(--font-display)]">
+              <h1 className="text-4xl sm:text-5xl lg:text-[clamp(2.75rem,4.3vw,3.75rem)] font-bold text-zinc-900 tracking-[-0.02em] leading-[1.05] font-[family-name:var(--font-display)]">
                 {title}
               </h1>
               <p className="mt-4 text-base font-[family-name:var(--font-mono)] text-ember tracking-tight">

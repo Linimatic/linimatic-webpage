@@ -55,7 +55,6 @@
 @theme static {
   --font-display: var(--font-instrument-sans);
   --font-body: var(--font-source-sans-3);
-  --font-mono: var(--font-jetbrains-mono);
 }
 
 body {

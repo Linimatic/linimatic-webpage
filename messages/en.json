@@ -194,7 +194,7 @@
       }
     ]
   },
-  "industryTags": ["Automotive", "Furniture & Design", "Lighting", "Building & HVAC", "Electronics", "Industrial"],
+  "industryTags": ["Automotive", "Furniture & Design", "Lighting", "Building & Ventilation", "Electronics", "Industrial"],
   "team": {
     "eyebrow": "Your Contacts",
     "heading": "Talk to the people who do the work",
@@ -637,10 +637,10 @@
       }
     ],
     "sustainabilityEyebrow": "Responsibility",
-    "sustainabilityHeading": "Sustainability that\u2019s measured, not claimed",
+    "sustainabilityHeading": "Sustainability in production",
     "sustainability": {
-      "p1": "Zinc is infinitely recyclable. At Linimatic, virtually all casting scrap \u2014 runners, overflows, and reject parts \u2014 is remelted and fed back into production. Our closed-loop recycling means near-zero zinc waste leaves the facility. The low melting point of zinc (385\u00b0C vs. 660\u00b0C for aluminium) translates directly to lower energy consumption per casting cycle.",
-      "p2": "We invest in energy-efficient equipment, LED facility lighting, and heat recovery systems. Our lead-free Zinkers product line demonstrates that environmental responsibility and product performance are not trade-offs. For procurement teams with sustainability reporting requirements, we provide verified data on recycling rates, energy consumption, and waste metrics."
+      "p1": "Zinc can be recycled again and again without losing its properties. At Linimatic, we reuse surplus zinc directly in production and work continuously to reduce our consumption of energy and resources.",
+      "p2": "By choosing raw materials with a low CO₂ footprint, using energy-efficient production processes and running our own solar power system, we work purposefully to reduce our climate footprint. We also offer our customers CO₂ calculations for the individual component."
     },
     "industriesHeading": "Trusted across industries",
     "industriesDescription": "Zinc die-casting serves any industry where precision, surface quality, and reliability matter. Here are some of the sectors we work in\u2009—\u2009but if yours isn\u2019t listed, we\u2019d still love to hear from you.",
@@ -654,7 +654,7 @@
         "clients": "Frandsen \u00b7 Belux"
       },
       {
-        "name": "Building & HVAC",
+        "name": "Building & Ventilation",
         "clients": "VELUX \u00b7 ClimaWin"
       },
       {
@@ -663,7 +663,7 @@
       },
       {
         "name": "Automotive",
-        "clients": "European Tier 1 & 2 suppliers"
+        "clients": "Tier 3 supplier to the European automotive industry"
       },
       {
         "name": "Industrial & Tools",
@@ -795,7 +795,7 @@
         "slug": "velux-kanban",
         "client": "VELUX",
         "title": "Smooth collaboration with a forecast agreement",
-        "industry": "Building & HVAC",
+        "industry": "Building & Ventilation",
         "metric": "Forecast agreement renewed annually \u00b7 Robot introduced on the production line",
         "result": "A close, smooth collaboration for both parties \u2014 no constant renegotiation, with ongoing sparring and knowledge-sharing between Linimatic and VELUX."
       },
@@ -846,7 +846,7 @@
         "metaTitle": "VELUX — forecast agreement and automation",
         "metaDescription": "A standing Kanban and forecast agreement makes supply to VELUX Gåsdal predictable, with price protection against raw-material and currency swings.",
         "client": "VELUX",
-        "industry": "Building & HVAC",
+        "industry": "Building & Ventilation",
         "title": "Smooth collaboration with a forecast agreement",
         "metric": "Forecast agreement renewed annually · Robot introduced on the production line",
         "overview": "VELUX's Gåsdal division has run on a standing Kanban and forecast agreement with Linimatic for several years, making the collaboration easier and more predictable for both sides. The agreement is renewed every year, includes built-in price protection against raw material and currency swings — and has, among other things, led to a robot now handling the parts in production.",

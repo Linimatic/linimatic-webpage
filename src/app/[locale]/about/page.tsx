@@ -72,7 +72,7 @@ export default async function AboutPage({
             <div>
               <div className="flex items-center gap-4 mb-6">
                 <div className="w-8 h-px bg-ember" />
-                <span className="text-[11px] tracking-[0.3em] uppercase text-zinc-600 font-[family-name:var(--font-mono)]">
+                <span className="text-[11px] tracking-[0.3em] uppercase text-zinc-600">
                   {t("eyebrow")}
                 </span>
               </div>
@@ -113,10 +113,10 @@ export default async function AboutPage({
                   i === 0 ? "xl:border-l-0 xl:pl-0" : "xl:border-l xl:pl-8"
                 }`}
               >
-                <div className="text-2xl sm:text-3xl lg:text-4xl font-bold text-white tracking-tight font-[family-name:var(--font-mono)]">
+                <div className="text-2xl sm:text-3xl lg:text-4xl font-bold text-white tracking-tight font-[family-name:var(--font-display)]">
                   {stat.value}
                 </div>
-                <div className="mt-1 text-[11px] tracking-[0.15em] uppercase text-zinc-400 font-[family-name:var(--font-mono)]">
+                <div className="mt-1 text-[11px] tracking-[0.15em] uppercase text-zinc-400">
                   {stat.label}
                 </div>
               </div>
@@ -130,7 +130,7 @@ export default async function AboutPage({
         <div className="mx-auto max-w-[1800px] px-6 sm:px-10 lg:px-16 xl:px-20">
           <div className="flex items-center gap-4 mb-8">
             <div className="w-8 h-px bg-ember" />
-            <span className="text-[11px] tracking-[0.3em] uppercase text-zinc-600 font-[family-name:var(--font-mono)]">
+            <span className="text-[11px] tracking-[0.3em] uppercase text-zinc-600">
               {t("certificationsEyebrow")}
             </span>
           </div>
@@ -159,7 +159,7 @@ export default async function AboutPage({
           <div className="max-w-3xl">
             <div className="flex items-center gap-4 mb-8">
               <div className="w-8 h-px bg-ember" />
-              <span className="text-[11px] tracking-[0.3em] uppercase text-zinc-600 font-[family-name:var(--font-mono)]">
+              <span className="text-[11px] tracking-[0.3em] uppercase text-zinc-600">
                 {t("sustainabilityEyebrow")}
               </span>
             </div>
@@ -189,7 +189,7 @@ export default async function AboutPage({
                 <h3 className="text-base font-semibold text-zinc-900 font-[family-name:var(--font-display)]">
                   {industry.name}
                 </h3>
-                <p className="mt-1 text-sm text-ember font-[family-name:var(--font-mono)]">
+                <p className="mt-1 text-sm text-zinc-600">
                   {industry.clients}
                 </p>
               </div>
@@ -228,7 +228,7 @@ export default async function AboutPage({
                 <div className="mt-3 flex flex-col gap-1">
                   <a
                     href={`tel:${member.phone.replace(/\s/g, "")}`}
-                    className="text-xs text-zinc-600 hover:text-ember transition-colors font-[family-name:var(--font-mono)]"
+                    className="text-xs text-zinc-600 hover:text-ember transition-colors"
                   >
                     {member.phone}
                   </a>
@@ -295,7 +295,7 @@ export default async function AboutPage({
                   )}
                   <time
                     dateTime={post.date}
-                    className="mt-4 block text-[11px] tracking-[0.2em] uppercase text-ember font-[family-name:var(--font-mono)]"
+                    className="mt-4 block text-[11px] tracking-[0.2em] uppercase text-zinc-600"
                   >
                     {formatNewsDate(post.date, locale)}
                   </time>

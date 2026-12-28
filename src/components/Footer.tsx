@@ -56,7 +56,7 @@ export function Footer() {
 
           {/* Services */}
           <div className="lg:col-span-3">
-            <h3 className="text-[11px] font-semibold text-zinc-400 tracking-[0.2em] uppercase mb-5 font-[family-name:var(--font-mono)]">
+            <h3 className="text-[11px] font-semibold text-zinc-400 tracking-[0.2em] uppercase mb-5">
               {t("servicesHeading")}
             </h3>
             <ul className="space-y-3">
@@ -75,7 +75,7 @@ export function Footer() {
 
           {/* Company */}
           <div className="lg:col-span-3">
-            <h3 className="text-[11px] font-semibold text-zinc-400 tracking-[0.2em] uppercase mb-5 font-[family-name:var(--font-mono)]">
+            <h3 className="text-[11px] font-semibold text-zinc-400 tracking-[0.2em] uppercase mb-5">
               {t("companyHeading")}
             </h3>
             <ul className="space-y-3">
@@ -94,7 +94,7 @@ export function Footer() {
 
           {/* Contact */}
           <div className="lg:col-span-3">
-            <h3 className="text-[11px] font-semibold text-zinc-400 tracking-[0.2em] uppercase mb-5 font-[family-name:var(--font-mono)]">
+            <h3 className="text-[11px] font-semibold text-zinc-400 tracking-[0.2em] uppercase mb-5">
               {t("contactHeading")}
             </h3>
             <address className="not-italic space-y-3 text-sm">
@@ -103,7 +103,7 @@ export function Footer() {
               <p>{t("address.country")}</p>
               <div className="pt-3 space-y-2">
                 <p>
-                  <a href="tel:+4548764040" className="font-[family-name:var(--font-mono)] text-zinc-300 hover:text-ember transition-colors">
+                  <a href="tel:+4548764040" className="text-zinc-300 hover:text-ember transition-colors">
                     {t("phone")}
                   </a>
                 </p>
@@ -119,10 +119,10 @@ export function Footer() {
 
         {/* Sub-footer */}
         <div className="mt-12 sm:mt-16 pt-8 border-t border-zinc-800/60 flex flex-col sm:flex-row justify-between items-center gap-4">
-          <p className="text-[11px] text-zinc-600 font-[family-name:var(--font-mono)] tracking-wide">
+          <p className="text-xs text-zinc-600">
             {t("copyright", { year: new Date().getFullYear() })}
           </p>
-          <div className="flex flex-wrap justify-center gap-x-6 gap-y-2 sm:gap-8 text-[11px] text-zinc-600 font-[family-name:var(--font-mono)] tracking-wide">
+          <div className="flex flex-wrap justify-center gap-x-6 gap-y-2 sm:gap-8 text-xs text-zinc-600">
             <Link href="/privacy" className="hover:text-zinc-400 transition-colors">{t("privacy")}</Link>
             <Link href="/cookies" className="hover:text-zinc-400 transition-colors">{t("cookies")}</Link>
             <CookieSettingsButton />

@@ -53,7 +53,7 @@ export default async function Co2Page({
       <div className="mx-auto max-w-3xl px-6 lg:px-10">
         <div className="flex items-center gap-4 mb-6">
           <div className="w-8 h-px bg-ember" />
-          <span className="text-[11px] tracking-[0.3em] uppercase text-zinc-600 font-[family-name:var(--font-mono)]">
+          <span className="text-[11px] tracking-[0.3em] uppercase text-zinc-600">
             {t("eyebrow")}
           </span>
         </div>
@@ -63,7 +63,7 @@ export default async function Co2Page({
         <p className="text-base text-zinc-600 leading-relaxed">{t("intro")}</p>
 
         <div className="mt-14">
-          <span className="text-[11px] tracking-[0.15em] uppercase text-zinc-500 font-[family-name:var(--font-mono)]">
+          <span className="text-[11px] tracking-[0.15em] uppercase text-zinc-500">
             {t("dataLabel")}
           </span>
           <div className="mt-4 grid grid-cols-2 lg:grid-cols-4 border-t border-zinc-200">
@@ -74,15 +74,15 @@ export default async function Co2Page({
                   i % 2 === 0 ? "border-l-0 pl-0" : "border-l pl-5"
                 } ${i === 0 ? "lg:border-l-0 lg:pl-0" : "lg:border-l lg:pl-6"}`}
               >
-                <div className="text-2xl sm:text-3xl lg:text-4xl font-bold text-zinc-900 tracking-tight font-[family-name:var(--font-mono)]">
+                <div className="text-2xl sm:text-3xl lg:text-4xl font-bold text-zinc-900 tracking-tight font-[family-name:var(--font-display)]">
                   {numberFormat.format(stat.value)}
                 </div>
                 {/* No `uppercase` here: CO2e is a fixed notation whose "e" must stay
                     lowercase, so the caps live in the translated string instead. */}
-                <div className="mt-1 text-[11px] tracking-[0.1em] text-ember font-[family-name:var(--font-mono)]">
+                <div className="mt-1 text-[11px] tracking-[0.1em] text-zinc-600">
                   {t("unit")}
                 </div>
-                <div className="mt-2 text-sm text-zinc-500 font-[family-name:var(--font-mono)]">
+                <div className="mt-2 text-sm text-zinc-500">
                   {stat.year}
                 </div>
               </div>

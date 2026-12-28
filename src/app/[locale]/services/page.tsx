@@ -97,7 +97,7 @@ export default async function ServicesPage({
           <div className="max-w-3xl">
             <div className="flex items-center gap-4 mb-6">
               <div className="w-8 h-px bg-ember" />
-              <span className="text-[11px] tracking-[0.3em] uppercase text-zinc-600 font-[family-name:var(--font-mono)]">
+              <span className="text-[11px] tracking-[0.3em] uppercase text-zinc-600">
                 {t("eyebrow")}
               </span>
             </div>
@@ -116,7 +116,7 @@ export default async function ServicesPage({
         <div className="mx-auto max-w-[1800px] px-6 sm:px-10 lg:px-16 xl:px-20">
           <div className="flex items-center gap-4 mb-5">
             <div className="w-8 h-px bg-ember" />
-            <span className="text-[11px] tracking-[0.3em] uppercase text-zinc-600 font-[family-name:var(--font-mono)]">
+            <span className="text-[11px] tracking-[0.3em] uppercase text-zinc-600">
               {t("catalogEyebrow")}
             </span>
           </div>
@@ -150,11 +150,11 @@ export default async function ServicesPage({
                 </div>
                 <div className="p-6 flex flex-col flex-1">
                   <div className="flex items-center gap-2.5 mb-3">
-                    <span className="text-[11px] font-bold text-ember font-[family-name:var(--font-mono)] leading-none">
+                    <span className="text-[11px] font-bold text-ember leading-none">
                       {service.icon}
                     </span>
                     <span className="w-4 h-px bg-zinc-300" />
-                    <span className="text-[10px] tracking-[0.2em] uppercase text-zinc-600 font-[family-name:var(--font-mono)]">
+                    <span className="text-[10px] tracking-[0.2em] uppercase text-zinc-600">
                       {service.label}
                     </span>
                   </div>
@@ -165,7 +165,7 @@ export default async function ServicesPage({
                     {serviceItems[i].description}
                   </p>
                   <div className="mt-4 flex items-center justify-between gap-3">
-                    <span className="text-[10px] tracking-[0.05em] text-ember font-[family-name:var(--font-mono)]">
+                    <span className="text-[13px] text-zinc-600">
                       {serviceItems[i].specs}
                     </span>
                     <svg className="h-4 w-4 text-zinc-600 group-hover:text-ember transition-all group-hover:translate-x-1 shrink-0" fill="none" viewBox="0 0 24 24" strokeWidth={2} stroke="currentColor">
@@ -185,7 +185,7 @@ export default async function ServicesPage({
           <div className="mb-10">
             <div className="flex items-center gap-4 mb-5">
               <div className="w-8 h-px bg-ember" />
-              <span className="text-[11px] tracking-[0.3em] uppercase text-zinc-400 font-[family-name:var(--font-mono)]">
+              <span className="text-[11px] tracking-[0.3em] uppercase text-zinc-400">
                 {t("matrixEyebrow")}
               </span>
             </div>
@@ -198,13 +198,13 @@ export default async function ServicesPage({
             <table className="w-full text-sm">
               <thead>
                 <tr className="border-b border-zinc-700">
-                  <th className="text-left py-4 pr-8 text-[11px] tracking-[0.15em] uppercase text-zinc-400 font-[family-name:var(--font-mono)] font-medium">
+                  <th className="text-left py-4 pr-8 text-[11px] tracking-[0.15em] uppercase text-zinc-400 font-medium">
                     {t("matrixCol1")}
                   </th>
-                  <th className="text-left py-4 pr-8 text-[11px] tracking-[0.15em] uppercase text-zinc-400 font-[family-name:var(--font-mono)] font-medium">
+                  <th className="text-left py-4 pr-8 text-[11px] tracking-[0.15em] uppercase text-zinc-400 font-medium">
                     {t("matrixCol2")}
                   </th>
-                  <th className="text-left py-4 text-[11px] tracking-[0.15em] uppercase text-zinc-400 font-[family-name:var(--font-mono)] font-medium">
+                  <th className="text-left py-4 text-[11px] tracking-[0.15em] uppercase text-zinc-400 font-medium">
                     {t("matrixCol3")}
                   </th>
                 </tr>
@@ -223,10 +223,10 @@ export default async function ServicesPage({
                         {row.service}
                       </Link>
                     </td>
-                    <td className="py-4 pr-8 text-zinc-400 font-[family-name:var(--font-mono)] text-[13px]">
+                    <td className="py-4 pr-8 text-zinc-400 text-sm">
                       {row.keySpecs}
                     </td>
-                    <td className="py-4 text-ember text-[13px] font-[family-name:var(--font-mono)]">
+                    <td className="py-4 text-zinc-400 text-sm">
                       {row.certifications}
                     </td>
                   </tr>
@@ -300,7 +300,7 @@ export default async function ServicesPage({
             </Link>
             <a
               href="tel:+4548764040"
-              className="inline-flex items-center justify-center gap-3 border border-zinc-600 hover:border-zinc-400 px-8 py-4 text-sm font-semibold tracking-wide text-zinc-300 hover:text-white transition-all font-[family-name:var(--font-mono)]"
+              className="inline-flex items-center justify-center gap-3 border border-zinc-600 hover:border-zinc-400 px-8 py-4 text-sm font-semibold tracking-wide text-zinc-300 hover:text-white transition-all"
             >
               +45 4876 4040
             </a>

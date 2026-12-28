@@ -67,7 +67,7 @@ export default async function CasesPage({
           <div className="max-w-3xl">
             <div className="flex items-center gap-4 mb-6">
               <div className="w-8 h-px bg-ember" />
-              <span className="text-[11px] tracking-[0.3em] uppercase text-zinc-600 font-[family-name:var(--font-mono)]">
+              <span className="text-[11px] tracking-[0.3em] uppercase text-zinc-600">
                 {t("eyebrow")}
               </span>
             </div>
@@ -89,9 +89,11 @@ export default async function CasesPage({
               <Link
                 key={item.slug}
                 href={`/cases/${item.slug}`}
-                className="group relative bg-zinc-900 overflow-hidden"
+                className="group relative flex flex-col bg-zinc-900 overflow-hidden"
               >
-                <div className="aspect-[3/2] sm:aspect-[4/3] relative">
+                {/* Text is in normal flow so the card grows when it outruns the aspect ratio;
+                    positioned absolutely, the client name was cut off on narrow screens. */}
+                <div className="aspect-[3/2] sm:aspect-[4/3] relative grow flex flex-col justify-end">
                   <Image
                     src={caseImages[item.slug] || "/images/services/casting-mold.jpg"}
                     alt={item.title}
@@ -99,22 +101,24 @@ export default async function CasesPage({
                     className="object-cover opacity-50 group-hover:opacity-100 transition-all duration-700 group-hover:scale-105"
                     sizes="(max-width: 1024px) 100vw, 33vw"
                   />
-                  <div className="absolute inset-0 bg-gradient-to-t from-zinc-950 via-zinc-950/40 to-transparent transition-opacity duration-700 group-hover:opacity-50" />
-                  <div className="absolute bottom-0 left-0 right-0 p-7">
-                    <span className="inline-block text-base sm:text-lg tracking-[0.15em] uppercase text-ember font-[family-name:var(--font-mono)] mb-1">
-                      {item.client}
-                    </span>
-                    <span className="inline-block text-[10px] tracking-[0.1em] uppercase text-zinc-400 font-[family-name:var(--font-mono)] ml-3">
-                      {item.industry}
-                    </span>
+                  <div className="absolute inset-0 bg-gradient-to-t from-zinc-950 via-zinc-950/70 to-zinc-950/40 transition-opacity duration-700 group-hover:opacity-50" />
+                  <div className="relative p-5 sm:p-6 lg:p-7">
+                    <div className="flex flex-wrap items-baseline gap-x-3">
+                      <span className="text-sm sm:text-base font-semibold tracking-[0.08em] uppercase text-zinc-300">
+                        {item.client}
+                      </span>
+                      <span className="text-[10px] tracking-[0.1em] uppercase text-zinc-300">
+                        {item.industry}
+                      </span>
+                    </div>
                     <h2 className="text-lg font-semibold text-white leading-tight font-[family-name:var(--font-display)] tracking-tight mt-2">
                       {item.title}
                     </h2>
-                    <p className="mt-2 text-sm text-zinc-400 font-[family-name:var(--font-mono)]">
+                    <p className="mt-2 text-sm text-zinc-300">
                       {item.metric}
                     </p>
                     {!isPlaceholder(item.result) && (
-                      <p className="mt-2 text-sm font-semibold text-ember">
+                      <p className="mt-2 text-sm text-zinc-300">
                         {item.result}
                       </p>
                     )}

@@ -200,8 +200,10 @@ export default async function ServiceDetailPage({
                   {t("eyebrow")}
                 </span>
               </div>
-              <h1 className="text-4xl sm:text-5xl lg:text-6xl font-bold text-zinc-900 tracking-[-0.02em] leading-[1.05] font-[family-name:var(--font-display)]">
-                {t("title")}
+              <h1 className="text-4xl sm:text-5xl lg:text-[clamp(2.75rem,4.3vw,3.75rem)] font-bold text-zinc-900 tracking-[-0.02em] leading-[1.05] font-[family-name:var(--font-display)]">
+                {/* Same words as the title, with soft hyphens where a long compound may break.
+                    Kept apart so they stay out of metadata and structured data. */}
+                {t.has("heading") ? t("heading") : t("title")}
               </h1>
               <div className="mt-6 max-w-2xl space-y-4">
                 {t("overview")
@@ -311,10 +313,10 @@ export default async function ServiceDetailPage({
               {specsNote}
             </p>
           )}
-          <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-px bg-zinc-800">
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-px bg-zinc-800">
             {specs.map((spec) => (
-              <div key={spec.label} className="bg-zinc-950 p-6 sm:p-8">
-                <div className="text-xl sm:text-2xl font-bold text-white font-[family-name:var(--font-mono)] tracking-tight">
+              <div key={spec.label} className="bg-zinc-950 p-5 sm:p-8 [overflow-wrap:anywhere]">
+                <div className="text-xl font-bold text-white font-[family-name:var(--font-mono)] tracking-tight">
                   {spec.value}
                 </div>
                 <div className="mt-2 text-[11px] tracking-[0.15em] uppercase text-zinc-400 font-[family-name:var(--font-mono)]">

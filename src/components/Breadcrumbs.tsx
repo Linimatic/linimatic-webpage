@@ -35,7 +35,7 @@ export async function Breadcrumbs({ items }: BreadcrumbsProps) {
         aria-label="Breadcrumb"
         className="mx-auto max-w-[1800px] px-6 sm:px-10 lg:px-16 xl:px-20 pt-28 pb-4"
       >
-        <ol className="flex items-center gap-2 text-[11px] tracking-[0.1em] uppercase font-[family-name:var(--font-mono)]">
+        <ol className="flex flex-wrap items-center gap-x-2 gap-y-1 text-[11px] tracking-[0.1em] uppercase font-[family-name:var(--font-mono)]">
           {allCrumbs.map((crumb, i) => (
             <li key={crumb.href} className="flex items-center gap-2">
               {i > 0 && (

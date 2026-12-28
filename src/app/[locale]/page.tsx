@@ -5,6 +5,7 @@ import {getTranslations, setRequestLocale} from 'next-intl/server';
 import {Link, routing} from '@/i18n/routing';
 import {buildMetadata, type Locale} from '@/lib/seo';
 import {HeroImageFader} from '@/components/HeroImageFader';
+import {Slogan} from '@/components/Slogan';
 import {TestimonialFader} from '@/components/TestimonialFader';
 
 /** Images/video that crossfade in the hero slot. Add more entries here to include them in the rotation. */
@@ -123,17 +124,22 @@ export default async function Home({params}: {params: Promise<{locale: string}>}
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-y-8 lg:gap-x-16 items-center">
             <div className="lg:col-start-1 lg:row-start-1 lg:self-end">
               <HeroEyebrow text={t('hero.eyebrow')} className="hidden lg:flex mb-8" />
+              {/* Fluid sizes keep "Højtryksstøbning" on one line in the column at every width;
+                  the soft hyphen in da.json is the fallback for wider system fonts. */}
               <h1 className="animate-fade-up delay-1">
-                <span className="block text-5xl sm:text-6xl lg:text-7xl xl:text-[5.5rem] font-bold text-zinc-900 hyphens-auto [overflow-wrap:break-word] leading-[0.92] tracking-[-0.03em] font-[family-name:var(--font-display)]">
+                <span className="block text-[clamp(2.25rem,10.8vw,3rem)] sm:text-6xl lg:text-[clamp(3rem,5vw,5.5rem)] font-bold text-zinc-900 hyphens-auto [overflow-wrap:break-word] leading-[0.92] tracking-[-0.03em] font-[family-name:var(--font-display)]">
                   {t('hero.headline1')}
                 </span>
-                <span className="block text-5xl sm:text-6xl lg:text-7xl xl:text-[5.5rem] font-bold hyphens-auto [overflow-wrap:break-word] leading-[0.92] tracking-[-0.03em] font-[family-name:var(--font-display)] mt-1">
+                <span className="block text-[clamp(2.25rem,10.8vw,3rem)] sm:text-6xl lg:text-[clamp(3rem,5vw,5.5rem)] font-bold hyphens-auto [overflow-wrap:break-word] leading-[0.92] tracking-[-0.03em] font-[family-name:var(--font-display)] mt-1">
                   {t('hero.headline2')} <span className="text-transparent bg-clip-text bg-gradient-to-r from-ember via-ember-light to-ember">{t('hero.headlineAccent')}</span>
                 </span>
               </h1>
             </div>
             <div className="animate-fade-up delay-2 lg:-mr-16 xl:-mr-20 lg:col-start-2 lg:row-start-1 lg:row-span-2">
-              <div className="relative aspect-[4/3] lg:aspect-square">
+              {/* From lg the image slot is 5:4 rather than square, so slogan + image together
+                  stay as tall as the text column and the hero does not grow. */}
+              <Slogan className="mb-6 h-16 sm:h-20 lg:h-24 xl:h-28" />
+              <div className="relative aspect-[4/3] lg:aspect-[5/4]">
                 <HeroImageFader items={heroItems.map((item) => ({ ...item, alt: t(item.altKey) }))} />
               </div>
             </div>

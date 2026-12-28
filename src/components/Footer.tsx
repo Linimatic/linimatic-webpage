@@ -1,7 +1,7 @@
-import Image from "next/image";
 import { useTranslations } from "next-intl";
 import { Link } from "@/i18n/routing";
 import { CookieSettingsButton } from "@/components/CookieSettingsButton";
+import { Slogan } from "@/components/Slogan";
 
 const serviceHrefs = [
   "/services/prototyping",
@@ -35,13 +35,7 @@ export function Footer() {
         <div className="grid grid-cols-1 gap-10 sm:grid-cols-2 lg:grid-cols-12 lg:gap-x-8 lg:gap-y-12">
           {/* Brand */}
           <div className="sm:col-span-2 lg:col-span-3">
-            <Image
-              src="/images/brand/linimatic-tagline-white.png"
-              alt={t("logoAlt")}
-              width={280}
-              height={60}
-              className="h-10 sm:h-12 w-auto opacity-80 mb-6"
-            />
+            <Slogan className="mb-6 h-10 sm:h-12 brightness-0 invert opacity-80" />
             <p className="text-sm leading-relaxed max-w-xs sm:max-w-sm">
               {t("brandDescription")}
             </p>

@@ -108,7 +108,7 @@ export default async function ZinkTemadagPage({
             <div>
               <div className="flex items-center gap-4 mb-6">
                 <div className="w-8 h-px bg-ember" />
-                <span className="text-[11px] tracking-[0.3em] uppercase text-zinc-600 font-[family-name:var(--font-mono)]">
+                <span className="text-[11px] tracking-[0.3em] uppercase text-zinc-600">
                   {t("eyebrow")}
                 </span>
               </div>
@@ -144,7 +144,7 @@ export default async function ZinkTemadagPage({
         <div className="mx-auto max-w-[1800px] px-6 sm:px-10 lg:px-16 xl:px-20">
           <div className="flex items-center gap-4 mb-8">
             <div className="w-8 h-px bg-ember" />
-            <span className="text-[11px] tracking-[0.3em] uppercase text-zinc-400 font-[family-name:var(--font-mono)]">
+            <span className="text-[11px] tracking-[0.3em] uppercase text-zinc-400">
               {t("datesHeading")}
             </span>
           </div>
@@ -171,7 +171,7 @@ export default async function ZinkTemadagPage({
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-x-10 gap-y-5 max-w-4xl">
             {agenda.map((item, i) => (
               <div key={item} className="flex items-start gap-4">
-                <span className="text-sm font-bold text-ember font-[family-name:var(--font-mono)] leading-6 shrink-0">
+                <span className="text-sm font-bold text-ember leading-6 shrink-0">
                   {String(i + 1).padStart(2, "0")}
                 </span>
                 <p className="text-base text-zinc-600 leading-6">{item}</p>
@@ -187,7 +187,7 @@ export default async function ZinkTemadagPage({
         <div className="mx-auto max-w-[1800px] px-6 sm:px-10 lg:px-16 xl:px-20">
           <div className="flex items-center gap-4 mb-5">
             <div className="w-8 h-px bg-ember" />
-            <span className="text-[11px] tracking-[0.3em] uppercase text-zinc-600 font-[family-name:var(--font-mono)]">
+            <span className="text-[11px] tracking-[0.3em] uppercase text-zinc-600">
               {t("contactHeading")}
             </span>
           </div>
@@ -200,7 +200,7 @@ export default async function ZinkTemadagPage({
             <div className="mt-3 flex flex-col gap-1">
               <a
                 href={`tel:${t("contactPhone").replace(/\s/g, "")}`}
-                className="text-sm text-zinc-600 hover:text-ember transition-colors font-[family-name:var(--font-mono)]"
+                className="text-sm text-zinc-600 hover:text-ember transition-colors"
               >
                 {t("contactPhone")}
               </a>

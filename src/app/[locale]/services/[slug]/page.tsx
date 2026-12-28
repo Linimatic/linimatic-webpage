@@ -198,7 +198,7 @@ export default async function ServiceDetailPage({
             <div className="px-6 sm:px-10 lg:px-16 xl:px-20 py-16 lg:py-24 flex flex-col justify-center">
               <div className="flex items-center gap-4 mb-6">
                 <div className="w-8 h-px bg-ember" />
-                <span className="text-[11px] tracking-[0.3em] uppercase text-zinc-600 font-[family-name:var(--font-mono)]">
+                <span className="text-[11px] tracking-[0.3em] uppercase text-zinc-600">
                   {t("eyebrow")}
                 </span>
               </div>
@@ -283,7 +283,7 @@ export default async function ServiceDetailPage({
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
             {processSteps.map((step, i) => (
               <div key={i} className="relative">
-                <span className="text-5xl font-bold text-zinc-100 font-[family-name:var(--font-mono)] leading-none select-none">
+                <span className="text-5xl font-bold text-zinc-100 font-[family-name:var(--font-display)] leading-none select-none">
                   {String(i + 1).padStart(2, "0")}
                 </span>
                 <h3 className="mt-2 text-sm font-semibold text-zinc-900 font-[family-name:var(--font-display)]">
@@ -303,7 +303,7 @@ export default async function ServiceDetailPage({
         <div className="mx-auto max-w-[1800px] px-6 sm:px-10 lg:px-16 xl:px-20">
           <div className="flex items-center gap-4 mb-8">
             <div className="w-8 h-px bg-ember" />
-            <span className="text-[11px] tracking-[0.3em] uppercase text-zinc-400 font-[family-name:var(--font-mono)]">
+            <span className="text-[11px] tracking-[0.3em] uppercase text-zinc-400">
               {t("specsEyebrow")}
             </span>
           </div>
@@ -311,17 +311,17 @@ export default async function ServiceDetailPage({
             {t("specsHeading")}
           </h2>
           {specsNote && (
-            <p className="text-center text-sm sm:text-base text-zinc-400 font-[family-name:var(--font-mono)] tracking-wide mb-6">
+            <p className="text-center text-sm sm:text-base text-zinc-400 mb-6">
               {specsNote}
             </p>
           )}
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-px bg-zinc-800">
             {specs.map((spec) => (
               <div key={spec.label} className="bg-zinc-950 p-5 sm:p-8 [overflow-wrap:anywhere]">
-                <div className="text-xl font-bold text-white font-[family-name:var(--font-mono)] tracking-tight">
+                <div className="text-xl font-bold text-white font-[family-name:var(--font-display)] tracking-tight">
                   {spec.value}
                 </div>
-                <div className="mt-2 text-[11px] tracking-[0.15em] uppercase text-zinc-400 font-[family-name:var(--font-mono)]">
+                <div className="mt-2 text-[11px] tracking-[0.15em] uppercase text-zinc-400">
                   {spec.label}
                 </div>
               </div>
@@ -433,7 +433,7 @@ export default async function ServiceDetailPage({
             </Link>
             <a
               href="tel:+4548764040"
-              className="inline-flex items-center justify-center gap-3 border border-zinc-600 hover:border-zinc-400 px-8 py-4 text-sm font-semibold tracking-wide text-zinc-300 hover:text-white transition-all font-[family-name:var(--font-mono)]"
+              className="inline-flex items-center justify-center gap-3 border border-zinc-600 hover:border-zinc-400 px-8 py-4 text-sm font-semibold tracking-wide text-zinc-300 hover:text-white transition-all"
             >
               +45 4876 4040
             </a>

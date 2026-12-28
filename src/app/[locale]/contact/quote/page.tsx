@@ -58,7 +58,7 @@ export default async function ContactQuotePage({
           <div className="max-w-2xl mb-16">
             <div className="flex items-center gap-4 mb-6">
               <div className="w-8 h-px bg-ember" />
-              <span className="text-[11px] tracking-[0.3em] uppercase text-zinc-600 font-[family-name:var(--font-mono)]">
+              <span className="text-[11px] tracking-[0.3em] uppercase text-zinc-600">
                 {t("eyebrow")}
               </span>
             </div>

@@ -194,7 +194,7 @@
       }
     ]
   },
-  "industryTags": ["Automotive", "Møbler & design", "Belysning", "Byggeri & HVAC", "Elektronik", "Industri"],
+  "industryTags": ["Automotive", "Møbler & design", "Belysning", "Byggeri & ventilation", "Elektronik", "Industri"],
   "team": {
     "eyebrow": "Dine kontakter",
     "heading": "Tal med dem, der udfører arbejdet",
@@ -640,10 +640,10 @@
       }
     ],
     "sustainabilityEyebrow": "Ansvar",
-    "sustainabilityHeading": "Bæredygtighed der er målt, ikke påstået",
+    "sustainabilityHeading": "Bæredygtighed i produktionen",
     "sustainability": {
-      "p1": "Zink er uendeligt genanvendeligt. Hos Linimatic genindsmæltes stort set alt støbningsspild — indløb, overløb og kasserede emner — og genindføres i produktionen. Vores lukkede kredsløbsgenanvendelse betyder, at nærmest intet zinkspild forlader faciliteten. Det lave smeltepunkt for zink (385\u00b0C vs. 660\u00b0C for aluminium) oversættes direkte til lavere energiforbrug pr. støbecyklus.",
-      "p2": "Vi investerer i energieffektivt udstyr, LED-belysning i faciliteten og varmegenvindingssystemer. Vores blyfrie Zinkers-produktlinje demonstrerer, at miljøansvar og produktpræstation ikke er modsætninger. For indkøbsteams med bæredygtighedsrapporteringskrav leverer vi verificerede data om genanvendelsesrater, energiforbrug og affaldsmålinger."
+      "p1": "Zink kan genanvendes igen og igen uden at miste sine egenskaber. Hos Linimatic genbruger vi overskydende zink direkte i produktionen og arbejder løbende på at reducere vores energi- og ressourceforbrug.",
+      "p2": "Gennem valg af råmaterialer med lavt CO₂-aftryk, energieffektive produktionsprocesser og eget solcelleanlæg arbejder vi målrettet på at reducere vores klimaaftryk. Vi tilbyder desuden vores kunder CO₂-beregninger på det enkelte emne."
     },
     "industriesHeading": "Betroet på tværs af brancher",
     "industriesDescription": "Zinktrykstøbning er relevant for alle industrier, hvor præcision, overfladekvalitet og pålidelighed er afgørende. Her er nogle af de sektorer vi arbejder med\u2009\u2014\u2009men er din branche ikke nævnt, vil vi stadig gerne høre fra dig.",
@@ -657,7 +657,7 @@
         "clients": "Frandsen · Belux"
       },
       {
-        "name": "Byggeri & HVAC",
+        "name": "Byggeri & ventilation",
         "clients": "VELUX · ClimaWin"
       },
       {
@@ -666,7 +666,7 @@
       },
       {
         "name": "Automotive",
-        "clients": "Europæiske Tier 1 & 2-leverandører"
+        "clients": "Tier 3-leverandør til den europæiske bilindustri"
       },
       {
         "name": "Industri & værktøj",
@@ -798,7 +798,7 @@
         "slug": "velux-kanban",
         "client": "VELUX",
         "title": "Smidigt samarbejde med forecast aftale",
-        "industry": "Byggeri & HVAC",
+        "industry": "Byggeri & ventilation",
         "metric": "Årligt fornyet forecast-aftale · Robot indført i produktionslinjen",
         "result": "Et tæt og smidigt samarbejde for begge parter — uden konstant genforhandling, med løbende sparring og videndeling mellem Linimatic og VELUX."
       },
@@ -849,7 +849,7 @@
         "metaTitle": "VELUX — forecast-aftale og automatisering",
         "metaDescription": "En fast Kanban- og forecast-aftale gør samarbejdet med VELUX Gåsdal forudsigeligt, med prisbeskyttelse mod råvare- og valutaudsving og en robot i drift.",
         "client": "VELUX",
-        "industry": "Byggeri & HVAC",
+        "industry": "Byggeri & ventilation",
         "title": "Smidigt samarbejde med forecast aftale",
         "metric": "Årligt fornyet forecast-aftale · Robot indført i produktionslinjen",
         "overview": "VELUX-afdelingen Gåsdal har i flere år kørt på en fast Kanban- og forecast-aftale med Linimatic, der gør samarbejdet lettere og mere forudsigeligt for begge parter. Aftalen fornyes hvert år, indeholder indbygget prisbeskyttelse mod udsving i råvarer og valuta — og har blandt andet ført til, at en robot nu håndterer emnerne i produktionen.",

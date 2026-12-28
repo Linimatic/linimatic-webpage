@@ -197,11 +197,11 @@ export function CookieConsent() {
                 <p className="text-sm text-zinc-400 leading-relaxed max-w-2xl">
                   {t("description")}{" "}
                   {t("readOur")}{" "}
-                  <Link href="/cookies" className="text-ember hover:text-ember-light underline underline-offset-2 transition-colors">
+                  <Link href="/cookies" className="text-white hover:text-ember-light underline underline-offset-2 transition-colors">
                     {t("cookiePolicy")}
                   </Link>{" "}
                   {t("and")}{" "}
-                  <Link href="/privacy" className="text-ember hover:text-ember-light underline underline-offset-2 transition-colors">
+                  <Link href="/privacy" className="text-white hover:text-ember-light underline underline-offset-2 transition-colors">
                     {t("privacyPolicy")}
                   </Link>.
                 </p>
@@ -245,7 +245,7 @@ export function CookieConsent() {
                     </div>
                     <div>
                       <div className="text-sm font-semibold text-white">{t("necessary.title")}</div>
-                      <span className="inline-block mt-1 text-[10px] tracking-wider uppercase text-zinc-400 font-[family-name:var(--font-mono)]">{t("necessary.status")}</span>
+                      <span className="inline-block mt-1 text-[10px] tracking-wider uppercase text-zinc-400">{t("necessary.status")}</span>
                       <p className="mt-1.5 text-xs text-zinc-400 leading-relaxed">
                         {t("necessary.description")}
                       </p>
@@ -271,8 +271,8 @@ export function CookieConsent() {
                     </div>
                     <div>
                       <div className="text-sm font-semibold text-white">{t("analytics.title")}</div>
-                      <span className={`inline-block mt-1 text-[10px] tracking-wider uppercase font-[family-name:var(--font-mono)] ${
-                        preferences.analytics ? "text-ember" : "text-zinc-600"
+                      <span className={`inline-block mt-1 text-[10px] tracking-wider uppercase ${
+                        preferences.analytics ? "text-zinc-300" : "text-zinc-600"
                       }`}>
                         {preferences.analytics ? t("analytics.enabled") : t("analytics.disabled")}
                       </span>

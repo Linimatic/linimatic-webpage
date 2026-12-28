@@ -27,7 +27,7 @@ export function PersonCard({ person, photo }: { person: Person; photo: string })
         <div className="mt-3 flex flex-col items-center gap-1">
           <a
             href={`tel:${person.phone.replace(/\s/g, "")}`}
-            className="text-sm text-zinc-600 hover:text-ember transition-colors font-[family-name:var(--font-mono)]"
+            className="text-sm text-zinc-600 hover:text-ember transition-colors"
           >
             {person.phone}
           </a>

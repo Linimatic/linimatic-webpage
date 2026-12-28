@@ -5,7 +5,6 @@ import { notFound } from "next/navigation";
 import {
   Instrument_Sans,
   Source_Sans_3,
-  JetBrains_Mono,
 } from "next/font/google";
 import { NextIntlClientProvider, hasLocale } from "next-intl";
 import { getMessages, getTranslations, setRequestLocale } from "next-intl/server";
@@ -35,13 +34,6 @@ const sourceSans = Source_Sans_3({
   variable: "--font-source-sans-3",
   subsets: ["latin", "latin-ext"],
   weight: ["400", "500", "600"],
-  display: "swap",
-});
-
-const jetbrainsMono = JetBrains_Mono({
-  variable: "--font-jetbrains-mono",
-  subsets: ["latin"],
-  weight: ["400", "500"],
   display: "swap",
 });
 
@@ -165,7 +157,7 @@ export default async function LocaleLayout({
   return (
     <html
       lang={locale}
-      className={`${instrumentSans.variable} ${sourceSans.variable} ${jetbrainsMono.variable} scroll-smooth`}
+      className={`${instrumentSans.variable} ${sourceSans.variable} scroll-smooth`}
     >
       <head>{selectionBridgeSource ? <script dangerouslySetInnerHTML={{ __html: selectionBridgeSource }} /> : null}</head>
       <body className="antialiased">

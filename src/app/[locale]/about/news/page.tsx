@@ -52,7 +52,7 @@ export default async function NewsPage({
           <div className="max-w-3xl">
             <div className="flex items-center gap-4 mb-6">
               <div className="w-8 h-px bg-ember" />
-              <span className="text-[11px] tracking-[0.3em] uppercase text-zinc-600 font-[family-name:var(--font-mono)]">
+              <span className="text-[11px] tracking-[0.3em] uppercase text-zinc-600">
                 {t("eyebrow")}
               </span>
             </div>
@@ -94,7 +94,7 @@ export default async function NewsPage({
                     <div className="flex flex-col justify-center">
                       <time
                         dateTime={post.date}
-                        className="text-[11px] tracking-[0.2em] uppercase text-ember font-[family-name:var(--font-mono)]"
+                        className="text-[11px] tracking-[0.2em] uppercase text-zinc-600"
                       >
                         {formatNewsDate(post.date, locale)}
                       </time>

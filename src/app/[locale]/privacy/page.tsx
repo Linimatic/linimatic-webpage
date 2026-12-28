@@ -43,7 +43,7 @@ export default async function PrivacyPolicyPage({
       <div className="mx-auto max-w-3xl px-6 lg:px-10">
         <div className="flex items-center gap-4 mb-6">
           <div className="w-8 h-px bg-ember" />
-          <span className="text-[11px] tracking-[0.3em] uppercase text-zinc-600 font-[family-name:var(--font-mono)]">
+          <span className="text-[11px] tracking-[0.3em] uppercase text-zinc-600">
             {t("eyebrow")}
           </span>
         </div>
@@ -51,7 +51,7 @@ export default async function PrivacyPolicyPage({
         <h1 className="text-3xl sm:text-5xl font-bold text-zinc-900 tracking-[-0.02em] font-[family-name:var(--font-display)] mb-8">
           {t("title")}
         </h1>
-        <p className="text-sm text-zinc-600 font-[family-name:var(--font-mono)] mb-12">
+        <p className="text-sm text-zinc-600 mb-12">
           {t("lastUpdated")}
         </p>
 
@@ -63,10 +63,10 @@ export default async function PrivacyPolicyPage({
             Bomose Allé 12<br />
             DK-3200 Helsinge, Denmark<br />
             CVR: DK-20254386<br />
-            <a href="mailto:linimatic@linimatic.dk" className="text-ember hover:text-ember-light transition-colors">
+            <a href="mailto:linimatic@linimatic.dk" className="text-zinc-900 underline underline-offset-2 hover:text-ember transition-colors">
               linimatic@linimatic.dk
             </a><br />
-            <span className="font-[family-name:var(--font-mono)]">+45 4876 4040</span>
+            +45 4876 4040
           </p>
 
           <h2>{t("whatWeCollectHeading")}</h2>
@@ -105,7 +105,7 @@ export default async function PrivacyPolicyPage({
                   href="https://vercel.com/legal/dpa"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="text-ember underline underline-offset-2 hover:text-ember-light transition-colors"
+                  className="text-zinc-900 underline underline-offset-2 hover:text-ember transition-colors"
                 >
                   {chunks}
                 </a>
@@ -127,7 +127,7 @@ export default async function PrivacyPolicyPage({
             Datatilsynet<br />
             Carl Jacobsens Vej 35<br />
             2500 Valby, Denmark<br />
-            <span className="font-[family-name:var(--font-mono)]">+45 3319 3200</span><br />
+            +45 3319 3200<br />
             dt@datatilsynet.dk
           </p>
 

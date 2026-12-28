@@ -87,7 +87,7 @@ export default async function WhyZincPage({
             <div>
               <div className="flex items-center gap-4 mb-6">
                 <div className="w-8 h-px bg-ember" />
-                <span className="text-[11px] tracking-[0.3em] uppercase text-zinc-600 font-[family-name:var(--font-mono)]">
+                <span className="text-[11px] tracking-[0.3em] uppercase text-zinc-600">
                   {t("eyebrow")}
                 </span>
               </div>
@@ -129,7 +129,7 @@ export default async function WhyZincPage({
             {advantages.map((adv, i) => (
               <div key={adv.title} className="bg-white p-8 sm:p-10">
                 <div className="flex items-baseline gap-3 mb-3">
-                  <span className="font-[family-name:var(--font-mono)] text-xl font-bold text-ember">
+                  <span className="font-[family-name:var(--font-display)] text-xl font-bold text-ember">
                     {String(i + 1).padStart(2, "0")}
                   </span>
                   <h3 className="text-lg font-semibold text-zinc-900 font-[family-name:var(--font-display)]">
@@ -163,9 +163,9 @@ export default async function WhyZincPage({
                   {comparisonHeaders.map((header, i) => (
                     <th
                       key={header}
-                      className={`text-left py-4 pr-6 text-[11px] tracking-[0.15em] uppercase font-[family-name:var(--font-mono)] font-medium ${
+                      className={`text-left py-4 pr-6 text-[11px] tracking-[0.15em] uppercase font-medium ${
                         i === 1
-                          ? "text-ember"
+                          ? "text-zinc-900"
                           : "text-zinc-600"
                       }`}
                     >
@@ -183,16 +183,16 @@ export default async function WhyZincPage({
                     <td className="py-3 pr-6 font-medium text-zinc-700">
                       {row.property}
                     </td>
-                    <td className="py-3 pr-6 text-zinc-900 font-semibold font-[family-name:var(--font-mono)]">
+                    <td className="py-3 pr-6 text-zinc-900 font-semibold">
                       {row.zinc}
                     </td>
-                    <td className="py-3 pr-6 text-zinc-600 font-[family-name:var(--font-mono)]">
+                    <td className="py-3 pr-6 text-zinc-600">
                       {row.aluminum}
                     </td>
-                    <td className="py-3 pr-6 text-zinc-600 font-[family-name:var(--font-mono)]">
+                    <td className="py-3 pr-6 text-zinc-600">
                       {row.magnesium}
                     </td>
-                    <td className="py-3 text-zinc-600 font-[family-name:var(--font-mono)]">
+                    <td className="py-3 text-zinc-600">
                       {row.plastic}
                     </td>
                   </tr>
@@ -219,19 +219,19 @@ export default async function WhyZincPage({
             <table className="w-full text-sm border-collapse">
               <thead>
                 <tr className="border-b-2 border-zinc-300">
-                  <th className="text-left py-4 pr-6 text-[11px] tracking-[0.15em] uppercase text-zinc-600 font-[family-name:var(--font-mono)] font-medium">
+                  <th className="text-left py-4 pr-6 text-[11px] tracking-[0.15em] uppercase text-zinc-600 font-medium">
                     {t("alloys.colAlloy")}
                   </th>
-                  <th className="text-left py-4 pr-6 text-[11px] tracking-[0.15em] uppercase text-zinc-600 font-[family-name:var(--font-mono)] font-medium">
+                  <th className="text-left py-4 pr-6 text-[11px] tracking-[0.15em] uppercase text-zinc-600 font-medium">
                     {t("alloys.colTensile")}
                   </th>
-                  <th className="text-left py-4 pr-6 text-[11px] tracking-[0.15em] uppercase text-zinc-600 font-[family-name:var(--font-mono)] font-medium">
+                  <th className="text-left py-4 pr-6 text-[11px] tracking-[0.15em] uppercase text-zinc-600 font-medium">
                     {t("alloys.colElongation")}
                   </th>
-                  <th className="text-left py-4 pr-6 text-[11px] tracking-[0.15em] uppercase text-zinc-600 font-[family-name:var(--font-mono)] font-medium">
+                  <th className="text-left py-4 pr-6 text-[11px] tracking-[0.15em] uppercase text-zinc-600 font-medium">
                     {t("alloys.colHardness")}
                   </th>
-                  <th className="text-left py-4 text-[11px] tracking-[0.15em] uppercase text-zinc-600 font-[family-name:var(--font-mono)] font-medium">
+                  <th className="text-left py-4 text-[11px] tracking-[0.15em] uppercase text-zinc-600 font-medium">
                     {t("alloys.colUse")}
                   </th>
                 </tr>
@@ -245,13 +245,13 @@ export default async function WhyZincPage({
                     <td className="py-3 pr-6 font-semibold text-zinc-900">
                       {row.name}
                     </td>
-                    <td className="py-3 pr-6 text-zinc-600 font-[family-name:var(--font-mono)]">
+                    <td className="py-3 pr-6 text-zinc-600">
                       {row.tensile}
                     </td>
-                    <td className="py-3 pr-6 text-zinc-600 font-[family-name:var(--font-mono)]">
+                    <td className="py-3 pr-6 text-zinc-600">
                       {row.elongation}
                     </td>
-                    <td className="py-3 pr-6 text-zinc-600 font-[family-name:var(--font-mono)]">
+                    <td className="py-3 pr-6 text-zinc-600">
                       {row.hardness}
                     </td>
                     <td className="py-3 text-zinc-600">{row.use}</td>

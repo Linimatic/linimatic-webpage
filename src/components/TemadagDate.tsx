@@ -31,14 +31,14 @@ export function TemadagDate({
       }`}
     >
       <span
-        className={`text-4xl sm:text-6xl font-bold font-[family-name:var(--font-mono)] tracking-tight ${
+        className={`text-4xl sm:text-6xl font-bold font-[family-name:var(--font-display)] tracking-tight ${
           passed ? "text-zinc-500 line-through decoration-2" : "text-white"
         }`}
       >
         {date}
       </span>
       {passed && (
-        <span className="mt-3 block text-[11px] tracking-[0.3em] uppercase text-zinc-500 font-[family-name:var(--font-mono)]">
+        <span className="mt-3 block text-[11px] tracking-[0.3em] uppercase text-zinc-500">
           {pastLabel}
         </span>
       )}

@@ -67,7 +67,7 @@ function HeroEyebrow({ text, className }: { text: string; className: string }) {
   return (
     <div className={`items-center gap-4 animate-fade-up ${className}`}>
       <div className="w-12 h-px bg-ember" />
-      <span className="text-[11px] tracking-[0.3em] uppercase text-zinc-600 font-[family-name:var(--font-mono)]">
+      <span className="text-[11px] tracking-[0.3em] uppercase text-zinc-600">
         {text}
       </span>
     </div>
@@ -180,8 +180,8 @@ export default async function Home({params}: {params: Promise<{locale: string}>}
                     i === 0 ? "xl:border-l-0 xl:pl-0" : "xl:border-l xl:pl-8"
                   } ${i >= 4 ? "hidden sm:block" : ""}`}
                 >
-                  <div className="text-2xl sm:text-3xl lg:text-4xl font-bold text-white tracking-tight font-[family-name:var(--font-mono)]">{stat.value}</div>
-                  <div className="mt-1 text-[10px] sm:text-[11px] tracking-[0.15em] uppercase text-zinc-400 font-[family-name:var(--font-mono)]">{stat.label}</div>
+                  <div className="text-2xl sm:text-3xl lg:text-4xl font-bold text-white tracking-tight font-[family-name:var(--font-display)]">{stat.value}</div>
+                  <div className="mt-1 text-[10px] sm:text-[11px] tracking-[0.15em] uppercase text-zinc-400">{stat.label}</div>
                 </div>
               ))}
             </div>
@@ -189,7 +189,7 @@ export default async function Home({params}: {params: Promise<{locale: string}>}
             {/* Client logos — carousel on dark background */}
             <div className="border-t border-zinc-800 py-8">
               <div className="text-center mb-5">
-                <span className="text-[10px] sm:text-[11px] tracking-[0.15em] uppercase text-zinc-400 font-[family-name:var(--font-mono)]">{t('clients.trustedBy')}</span>
+                <span className="text-[10px] sm:text-[11px] tracking-[0.15em] uppercase text-zinc-400">{t('clients.trustedBy')}</span>
               </div>
               <div className="relative max-w-3xl mx-auto overflow-hidden">
                 {/* Fade edges — dark variant */}
@@ -236,7 +236,7 @@ export default async function Home({params}: {params: Promise<{locale: string}>}
           <div className="mb-10 sm:mb-14 lg:mb-16">
             <div className="flex items-center gap-4 mb-5">
               <div className="w-8 h-px bg-ember" />
-              <span className="text-[11px] tracking-[0.3em] uppercase text-zinc-600 font-[family-name:var(--font-mono)]">
+              <span className="text-[11px] tracking-[0.3em] uppercase text-zinc-600">
                 {t('valueChain.eyebrow')}
               </span>
             </div>
@@ -265,8 +265,8 @@ export default async function Home({params}: {params: Promise<{locale: string}>}
                     <div className="relative z-10 flex items-center gap-3 mb-5 lg:mb-6">
                       <div className="relative w-20 h-20 flex flex-col items-center justify-center bg-zinc-950 text-white shrink-0 px-2 transition-colors duration-300 group-hover:bg-ember">
                         <span className="absolute inset-x-0 top-0 h-[3px] bg-ember transition-colors duration-300 group-hover:bg-zinc-950" />
-                        <span className="text-[10px] tracking-[0.08em] uppercase text-ember leading-none text-center font-[family-name:var(--font-mono)] transition-colors duration-300 group-hover:text-zinc-950">{step.label}</span>
-                        <span className="text-xl font-bold leading-none mt-1 font-[family-name:var(--font-mono)] transition-colors duration-300 group-hover:text-zinc-950">{step.number}</span>
+                        <span className="text-[10px] tracking-[0.08em] uppercase text-zinc-300 leading-none text-center transition-colors duration-300 group-hover:text-zinc-950">{step.label}</span>
+                        <span className="text-xl font-bold leading-none mt-1 font-[family-name:var(--font-display)] transition-colors duration-300 group-hover:text-zinc-950">{step.number}</span>
                       </div>
                       {!isLast && (
                         <div className="hidden lg:flex flex-1 items-center gap-1.5 pr-1">
@@ -281,7 +281,7 @@ export default async function Home({params}: {params: Promise<{locale: string}>}
                     <div className="pr-4 lg:pr-5 pb-8 lg:pb-0 flex flex-col flex-1">
                       <h3 className="text-base font-semibold text-zinc-900 group-hover:text-ember transition-colors duration-300 font-[family-name:var(--font-display)] tracking-tight mb-1.5">{step.title}</h3>
                       <p className="text-[15px] text-zinc-600 leading-relaxed">{step.description}</p>
-                      <p className="mt-auto pt-3 text-[11px] tracking-[0.05em] text-ember font-[family-name:var(--font-mono)]">{step.specs}</p>
+                      <p className="mt-auto pt-3 text-[13px] text-zinc-600">{step.specs}</p>
                     </div>
                   </Link>
                   {/* Vertical connector between stacked steps (below lg only) */}
@@ -336,7 +336,7 @@ export default async function Home({params}: {params: Promise<{locale: string}>}
             <div>
               <div className="flex items-center gap-4 mb-5">
                 <div className="w-8 h-px bg-ember" />
-                <span className="text-[11px] tracking-[0.3em] uppercase text-zinc-400 font-[family-name:var(--font-mono)]">{t('cases.eyebrow')}</span>
+                <span className="text-[11px] tracking-[0.3em] uppercase text-zinc-400">{t('cases.eyebrow')}</span>
               </div>
               <h2 className="text-4xl sm:text-5xl font-bold text-white tracking-[-0.02em] leading-[1.05] font-[family-name:var(--font-display)]">{t('cases.heading')}</h2>
             </div>
@@ -348,22 +348,24 @@ export default async function Home({params}: {params: Promise<{locale: string}>}
 
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
             {caseItems.map((item, i) => (
-              <Link key={item.client} href={caseImages[i].href} className="group relative bg-zinc-900 overflow-hidden">
-                <div className="aspect-[3/2] sm:aspect-[4/3] relative">
+              <Link key={item.client} href={caseImages[i].href} className="group relative flex flex-col bg-zinc-900 overflow-hidden">
+                {/* Text is in normal flow so the card grows when it outruns the aspect ratio;
+                    positioned absolutely, the client name was cut off on narrow screens. */}
+                <div className="aspect-[3/2] sm:aspect-[4/3] relative grow flex flex-col justify-end">
                   <Image src={caseImages[i].image} alt={item.title} fill className="object-cover opacity-50 group-hover:opacity-100 transition-all duration-700 group-hover:scale-105" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw" />
-                  <div className="absolute inset-0 bg-gradient-to-t from-zinc-950 via-zinc-950/40 to-transparent transition-opacity duration-700 group-hover:opacity-50" />
-                  <div className="absolute bottom-0 left-0 right-0 p-5 sm:p-6 lg:p-7">
-                    <span className="inline-block text-base sm:text-lg tracking-[0.15em] uppercase text-ember font-[family-name:var(--font-mono)] mb-3">{item.client}</span>
+                  <div className="absolute inset-0 bg-gradient-to-t from-zinc-950 via-zinc-950/70 to-zinc-950/40 transition-opacity duration-700 group-hover:opacity-50" />
+                  <div className="relative p-5 sm:p-6 lg:p-7">
+                    <span className="inline-block text-sm sm:text-base font-semibold tracking-[0.08em] uppercase text-zinc-300 mb-2">{item.client}</span>
                     <h3 className="text-lg font-semibold text-white leading-tight font-[family-name:var(--font-display)] tracking-tight">{item.title}</h3>
-                    <p className="mt-2 text-sm text-zinc-400 font-[family-name:var(--font-mono)]">{item.metric}</p>
+                    <p className="mt-2 text-sm text-zinc-300">{item.metric}</p>
                     {/* Result — placeholder styled visibly */}
                     {isPlaceholder(item.result) ? (
                       <div className="mt-3 border border-dashed border-amber-500/50 bg-amber-500/10 px-3 py-2 rounded-sm">
-                        <span className="text-[10px] font-bold tracking-wider uppercase text-amber-400 font-[family-name:var(--font-mono)]">Content needed: </span>
+                        <span className="text-[10px] font-bold tracking-wider uppercase text-amber-400">Content needed: </span>
                         <span className="text-xs text-amber-300/80">{item.result.replace(/^(PLACEHOLDER|PLADSHOLDER|PLATZHALTER):\s*/, '')}</span>
                       </div>
                     ) : (
-                      <p className="mt-3 text-sm font-semibold text-ember">{item.result}</p>
+                      <p className="mt-2 text-sm text-zinc-300">{item.result}</p>
                     )}
                   </div>
                 </div>
@@ -379,7 +381,7 @@ export default async function Home({params}: {params: Promise<{locale: string}>}
           <div className="text-center max-w-3xl mx-auto mb-10 sm:mb-14 lg:mb-16">
             <div className="flex items-center justify-center gap-4 mb-5">
               <div className="w-8 h-px bg-ember" />
-              <span className="text-[11px] tracking-[0.3em] uppercase text-zinc-600 font-[family-name:var(--font-mono)]">{t('team.eyebrow')}</span>
+              <span className="text-[11px] tracking-[0.3em] uppercase text-zinc-600">{t('team.eyebrow')}</span>
               <div className="w-8 h-px bg-ember" />
             </div>
             <h2 className="text-3xl sm:text-4xl font-bold text-zinc-900 tracking-[-0.02em] font-[family-name:var(--font-display)]">{t('team.heading')}</h2>
@@ -402,7 +404,7 @@ export default async function Home({params}: {params: Promise<{locale: string}>}
                   <h3 className="text-base font-semibold text-zinc-900 font-[family-name:var(--font-display)]">{member.name}</h3>
                   <p className="text-sm text-zinc-600">{member.role}</p>
                   <div className="mt-3 flex flex-col items-center gap-1">
-                    <a href={`tel:${member.phone.replace(/\s/g, '')}`} className="text-xs text-zinc-600 hover:text-ember transition-colors font-[family-name:var(--font-mono)]">{member.phone}</a>
+                    <a href={`tel:${member.phone.replace(/\s/g, '')}`} className="text-xs text-zinc-600 hover:text-ember transition-colors">{member.phone}</a>
                     <a href={`mailto:${member.email}`} className="text-xs text-zinc-600 hover:text-ember transition-colors">{member.email}</a>
                   </div>
                 </div>
@@ -421,8 +423,8 @@ export default async function Home({params}: {params: Promise<{locale: string}>}
           <div className="max-w-2xl">
             <h2 className="text-4xl sm:text-5xl lg:text-6xl font-bold text-white tracking-[-0.02em] leading-[1.05] font-[family-name:var(--font-display)]">{t('cta.heading')}</h2>
             <p className="mt-6 text-lg text-zinc-400 leading-relaxed max-w-lg">{t('cta.description')}</p>
-            <div className="mt-4 inline-flex items-center gap-2 text-sm text-ember font-[family-name:var(--font-mono)]">
-              <svg className="h-4 w-4" fill="none" viewBox="0 0 24 24" strokeWidth={2} stroke="currentColor"><path strokeLinecap="round" strokeLinejoin="round" d="M12 6v6h4.5m4.5 0a9 9 0 1 1-18 0 9 9 0 0 1 18 0Z" /></svg>
+            <div className="mt-4 inline-flex items-center gap-2 text-sm text-zinc-400">
+              <svg className="h-4 w-4 text-ember" fill="none" viewBox="0 0 24 24" strokeWidth={2} stroke="currentColor"><path strokeLinecap="round" strokeLinejoin="round" d="M12 6v6h4.5m4.5 0a9 9 0 1 1-18 0 9 9 0 0 1 18 0Z" /></svg>
               {t('cta.responsePromise')}
             </div>
             <div className="mt-10 flex flex-col sm:flex-row gap-4">
@@ -430,7 +432,7 @@ export default async function Home({params}: {params: Promise<{locale: string}>}
                 {t('cta.getInTouch')}
                 <svg className="h-4 w-4 transition-transform group-hover:translate-x-1" fill="none" viewBox="0 0 24 24" strokeWidth={2} stroke="currentColor"><path strokeLinecap="round" strokeLinejoin="round" d="M13.5 4.5 21 12m0 0-7.5 7.5M21 12H3" /></svg>
               </Link>
-              <a href="tel:+4548764040" className="inline-flex items-center justify-center gap-3 border border-zinc-600 hover:border-zinc-400 px-8 py-4 text-sm font-semibold tracking-wide text-zinc-300 hover:text-white transition-all font-[family-name:var(--font-mono)]">
+              <a href="tel:+4548764040" className="inline-flex items-center justify-center gap-3 border border-zinc-600 hover:border-zinc-400 px-8 py-4 text-sm font-semibold tracking-wide text-zinc-300 hover:text-white transition-all">
                 {t('cta.phone')}
               </a>
             </div>

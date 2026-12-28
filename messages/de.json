@@ -194,7 +194,7 @@
       }
     ]
   },
-  "industryTags": ["Automotive", "Möbel & Design", "Beleuchtung", "Bau & HVAC", "Elektronik", "Industrie"],
+  "industryTags": ["Automotive", "Möbel & Design", "Beleuchtung", "Bau & Lüftung", "Elektronik", "Industrie"],
   "team": {
     "eyebrow": "Ihre Ansprechpartner",
     "heading": "Sprechen Sie mit den Menschen, die die Arbeit machen",
@@ -640,10 +640,10 @@
       }
     ],
     "sustainabilityEyebrow": "Verantwortung",
-    "sustainabilityHeading": "Nachhaltigkeit, die gemessen wird, nicht behauptet",
+    "sustainabilityHeading": "Nachhaltigkeit in der Produktion",
     "sustainability": {
-      "p1": "Zink ist unendlich oft recyclebar. Bei Linimatic wird nahezu der gesamte Gussausschuss — Angüsse, Überläufe und Ausschussteile — wieder eingeschmolzen und in die Produktion zurückgeführt. Unser geschlossener Recyclingkreislauf bedeutet, dass kaum Zinkabfall das Werk verlässt. Der niedrige Schmelzpunkt von Zink (385 °C gegenüber 660 °C bei Aluminium) führt direkt zu einem geringeren Energieverbrauch pro Gießzyklus.",
-      "p2": "Wir investieren in energieeffiziente Anlagen, LED-Hallenbeleuchtung und Wärmerückgewinnungssysteme. Unsere bleifreie Zinkers-Produktlinie zeigt, dass Umweltverantwortung und Produktleistung keine Gegensätze sind. Für Einkaufsteams mit Nachhaltigkeitsberichtspflichten stellen wir verifizierte Daten zu Recyclingquoten, Energieverbrauch und Abfallkennzahlen zur Verfügung."
+      "p1": "Zink lässt sich immer wieder recyceln, ohne seine Eigenschaften zu verlieren. Bei Linimatic verwenden wir überschüssiges Zink direkt in der Produktion wieder und arbeiten kontinuierlich daran, unseren Energie- und Ressourcenverbrauch zu senken.",
+      "p2": "Durch die Wahl von Rohstoffen mit niedrigem CO₂-Fußabdruck, energieeffiziente Produktionsprozesse und eine eigene Solaranlage arbeiten wir gezielt daran, unseren Klimafußabdruck zu verringern. Darüber hinaus bieten wir unseren Kunden CO₂-Berechnungen für das einzelne Bauteil an."
     },
     "industriesHeading": "Vertraut in allen Branchen",
     "industriesDescription": "Zinkdruckguss eignet sich für jede Branche, in der Präzision, Oberflächenqualität und Zuverlässigkeit entscheidend sind. Hier sind einige Sektoren, in denen wir tätig sind\u2009\u2014\u2009aber auch wenn Ihre Branche nicht aufgeführt ist, freuen wir uns auf Ihre Anfrage.",
@@ -657,7 +657,7 @@
         "clients": "Frandsen · Belux"
       },
       {
-        "name": "Bau & HVAC",
+        "name": "Bau & Lüftung",
         "clients": "VELUX · ClimaWin"
       },
       {
@@ -666,7 +666,7 @@
       },
       {
         "name": "Automotive",
-        "clients": "Europäische Tier-1- & Tier-2-Zulieferer"
+        "clients": "Tier-3-Zulieferer der europäischen Automobilindustrie"
       },
       {
         "name": "Industrie & Werkzeuge",
@@ -798,7 +798,7 @@
         "slug": "velux-kanban",
         "client": "VELUX",
         "title": "Reibungslose Zusammenarbeit mit Forecast-Vereinbarung",
-        "industry": "Bau & HVAC",
+        "industry": "Bau & Lüftung",
         "metric": "Jährlich verlängerte Forecast-Vereinbarung · Roboter in der Produktionslinie eingeführt",
         "result": "Eine enge, reibungslose Zusammenarbeit für beide Seiten — ohne ständige Neuverhandlungen, mit laufendem Sparring und Wissensaustausch zwischen Linimatic und VELUX."
       },
@@ -849,7 +849,7 @@
         "metaTitle": "VELUX — Forecast-Vereinbarung und Robotik",
         "metaDescription": "Eine feste Kanban- und Forecast-Vereinbarung macht die Versorgung von VELUX Gåsdal planbar — mit Preisschutz gegen Rohstoff- und Währungsschwankungen.",
         "client": "VELUX",
-        "industry": "Bau & HVAC",
+        "industry": "Bau & Lüftung",
         "title": "Reibungslose Zusammenarbeit mit Forecast-Vereinbarung",
         "metric": "Jährlich verlängerte Forecast-Vereinbarung · Roboter in der Produktionslinie eingeführt",
         "overview": "Die VELUX-Abteilung Gåsdal arbeitet seit mehreren Jahren mit einer festen Kanban- und Forecast-Vereinbarung mit Linimatic, die die Zusammenarbeit einfacher und planbarer für beide Seiten macht. Die Vereinbarung wird jährlich verlängert, enthält einen eingebauten Preisschutz gegen Schwankungen bei Rohstoffen und Währungen — und hat unter anderem dazu geführt, dass ein Roboter die Teile heute in der Produktion handhabt.",

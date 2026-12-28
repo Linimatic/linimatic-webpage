@@ -232,7 +232,7 @@ export default async function ZinkersPage({
             <div>
               <div className="flex items-center gap-4 mb-6">
                 <div className="w-8 h-px bg-ember" />
-                <span className="text-[11px] tracking-[0.3em] uppercase text-zinc-600 font-[family-name:var(--font-mono)]">
+                <span className="text-[11px] tracking-[0.3em] uppercase text-zinc-600">
                   {t("eyebrow")}
                 </span>
               </div>
@@ -260,7 +260,7 @@ export default async function ZinkersPage({
               </a>
               <div className="mt-8 bg-white border border-zinc-200 border-l-2 border-l-ember p-4 sm:p-5 max-w-md">
                 <div className="min-w-0">
-                  <div className="text-[11px] tracking-[0.2em] uppercase text-zinc-500 font-[family-name:var(--font-mono)]">
+                  <div className="text-[11px] tracking-[0.2em] uppercase text-zinc-500">
                     {t("contactEyebrow")}
                   </div>
                   <div className="mt-1 text-lg font-semibold text-zinc-900 font-[family-name:var(--font-display)]">
@@ -269,7 +269,7 @@ export default async function ZinkersPage({
                   <div className="mt-1 flex flex-col text-sm">
                     <a
                       href={`tel:${CONTACT_PHONE.replace(/\s/g, "")}`}
-                      className="py-0.5 text-zinc-700 hover:text-ember transition-colors font-[family-name:var(--font-mono)] whitespace-nowrap"
+                      className="py-0.5 text-zinc-700 hover:text-ember transition-colors whitespace-nowrap"
                     >
                       {CONTACT_PHONE}
                     </a>
@@ -339,7 +339,7 @@ export default async function ZinkersPage({
                 <div key={model} className="bg-zinc-50 p-6 sm:p-8 lg:p-10">
                   <ModelDrawing model={model} />
                   <div className="mt-6 flex items-baseline gap-3">
-                    <span className="text-sm font-semibold text-ember font-[family-name:var(--font-mono)]">
+                    <span className="text-sm font-semibold text-ember">
                       {model}
                     </span>
                     <h3 className="text-xl sm:text-2xl font-semibold text-zinc-900 font-[family-name:var(--font-display)]">
@@ -351,7 +351,7 @@ export default async function ZinkersPage({
                   </p>
                   <dl className="mt-6 grid grid-cols-2 gap-4 border-t border-zinc-200 pt-5">
                     <div>
-                      <dt className="text-[11px] tracking-[0.2em] uppercase text-zinc-500 font-[family-name:var(--font-mono)]">
+                      <dt className="text-[11px] tracking-[0.2em] uppercase text-zinc-500">
                         {t("weightLabel")}
                       </dt>
                       <dd className="mt-1 text-base font-semibold text-zinc-900">
@@ -359,7 +359,7 @@ export default async function ZinkersPage({
                       </dd>
                     </div>
                     <div>
-                      <dt className="text-[11px] tracking-[0.2em] uppercase text-zinc-500 font-[family-name:var(--font-mono)]">
+                      <dt className="text-[11px] tracking-[0.2em] uppercase text-zinc-500">
                         {t("holeLabel")}
                       </dt>
                       <dd className="mt-1 text-base font-semibold text-zinc-900">
@@ -388,11 +388,11 @@ export default async function ZinkersPage({
               <div key={model} className="overflow-x-auto">
                 <table className="w-full min-w-[300px] border-collapse text-left">
                   <caption className="text-left pb-3 text-lg font-semibold text-zinc-900 font-[family-name:var(--font-display)]">
-                    <span className="text-ember font-[family-name:var(--font-mono)] text-sm mr-3">{model}</span>
+                    <span className="text-ember text-sm mr-3">{model}</span>
                     {t(`models.${model}.name`)}
                   </caption>
                   <thead>
-                    <tr className="border-b-2 border-zinc-900 text-[11px] tracking-[0.1em] sm:tracking-[0.15em] uppercase text-zinc-500 font-[family-name:var(--font-mono)]">
+                    <tr className="border-b-2 border-zinc-900 text-[11px] tracking-[0.1em] sm:tracking-[0.15em] uppercase text-zinc-500">
                       <th scope="col" className="py-2 pr-2 sm:pr-3 font-normal">{t("rangeColumns.type")}</th>
                       <th scope="col" className="py-2 px-2 sm:px-3 font-normal text-right">{t("rangeColumns.weight")}</th>
                       <th scope="col" className="py-2 px-2 sm:px-3 font-normal text-right">{t("rangeColumns.hole")}</th>
@@ -434,14 +434,14 @@ export default async function ZinkersPage({
             <table className="w-full min-w-[300px] border-collapse text-left">
               <thead>
                 <tr className="border-b-2 border-zinc-900">
-                  <th scope="col" className="py-3 pr-3 text-[11px] tracking-[0.2em] uppercase text-zinc-500 font-normal font-[family-name:var(--font-mono)] align-bottom">
+                  <th scope="col" className="py-3 pr-3 text-[11px] tracking-[0.2em] uppercase text-zinc-500 font-normal align-bottom">
                     {t("comparisonCriterion")}
                   </th>
-                  {comparisonColumns.map((col, i) => (
+                  {comparisonColumns.map((col) => (
                     <th
                       key={col}
                       scope="col"
-                      className={`py-3 px-1 sm:px-2 w-[20%] text-center text-[11px] sm:text-sm font-semibold align-bottom ${i === 0 ? "text-ember" : "text-zinc-900"}`}
+                      className="py-3 px-1 sm:px-2 w-[20%] text-center text-[11px] sm:text-sm font-semibold align-bottom text-zinc-900"
                     >
                       {col}
                     </th>

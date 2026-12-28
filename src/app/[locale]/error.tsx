@@ -12,7 +12,7 @@ export default function Error({
         <div className="max-w-2xl">
           <div className="flex items-center gap-4 mb-6">
             <div className="w-8 h-px bg-ember" />
-            <span className="text-[11px] tracking-[0.3em] uppercase text-zinc-600 font-[family-name:var(--font-mono)]">
+            <span className="text-[11px] tracking-[0.3em] uppercase text-zinc-600">
               Error
             </span>
           </div>

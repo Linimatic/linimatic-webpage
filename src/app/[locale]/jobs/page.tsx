@@ -107,7 +107,7 @@ export default async function JobsPage({
             <div>
               <div className="flex items-center gap-4 mb-6">
                 <div className="w-8 h-px bg-ember" />
-                <span className="text-[11px] tracking-[0.3em] uppercase text-zinc-600 font-[family-name:var(--font-mono)]">
+                <span className="text-[11px] tracking-[0.3em] uppercase text-zinc-600">
                   {t("eyebrow")}
                 </span>
               </div>
@@ -144,7 +144,7 @@ export default async function JobsPage({
           <div className="mb-12">
             <div className="flex items-center gap-4 mb-5">
               <div className="w-8 h-px bg-ember" />
-              <span className="text-[11px] tracking-[0.3em] uppercase text-zinc-600 font-[family-name:var(--font-mono)]">
+              <span className="text-[11px] tracking-[0.3em] uppercase text-zinc-600">
                 {t("positionsEyebrow")}
               </span>
             </div>
@@ -167,11 +167,11 @@ export default async function JobsPage({
                         {pos.title}
                       </h3>
                       <div className="flex items-center gap-3">
-                        <span className="text-[11px] tracking-[0.1em] uppercase text-ember font-[family-name:var(--font-mono)]">
+                        <span className="text-[11px] tracking-[0.1em] uppercase text-zinc-600">
                           {pos.department}
                         </span>
                         <span className="text-zinc-300">|</span>
-                        <span className="text-[11px] tracking-[0.1em] uppercase text-zinc-600 font-[family-name:var(--font-mono)]">
+                        <span className="text-[11px] tracking-[0.1em] uppercase text-zinc-600">
                           {pos.type}
                         </span>
                       </div>

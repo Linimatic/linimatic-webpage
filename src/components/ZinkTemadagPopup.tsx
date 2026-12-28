@@ -85,7 +85,7 @@ export function ZinkTemadagPopup() {
       <div className="p-6 sm:p-7">
         <div className="flex items-center gap-3 mb-3">
           <div className="w-6 h-px bg-ember" />
-          <span className="text-[10px] tracking-[0.3em] uppercase text-zinc-600 font-[family-name:var(--font-mono)]">
+          <span className="text-[10px] tracking-[0.3em] uppercase text-zinc-600">
             {t("eyebrow")}
           </span>
         </div>

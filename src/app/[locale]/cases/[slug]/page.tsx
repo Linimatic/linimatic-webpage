@@ -150,7 +150,7 @@ export default async function CaseDetailPage({
               {/* Eyebrow: client · industry */}
               <div className="flex items-center gap-4 mb-6">
                 <div className="w-8 h-px bg-ember" />
-                <span className="text-[11px] tracking-[0.3em] uppercase text-zinc-600 font-[family-name:var(--font-mono)]">
+                <span className="text-xs font-semibold tracking-[0.15em] uppercase text-zinc-600">
                   {client}
                   <span className="mx-2 text-zinc-300">·</span>
                   {industry}
@@ -159,7 +159,7 @@ export default async function CaseDetailPage({
               <h1 className="text-4xl sm:text-5xl lg:text-[clamp(2.75rem,4.3vw,3.75rem)] font-bold text-zinc-900 tracking-[-0.02em] leading-[1.05] font-[family-name:var(--font-display)]">
                 {title}
               </h1>
-              <p className="mt-4 text-base font-[family-name:var(--font-mono)] text-ember tracking-tight">
+              <p className="mt-4 text-base text-zinc-600">
                 {metric}
               </p>
               <p className="mt-5 text-lg sm:text-xl text-zinc-600 leading-relaxed max-w-2xl">
@@ -187,7 +187,7 @@ export default async function CaseDetailPage({
         <div className="mx-auto max-w-[1800px] px-6 sm:px-10 lg:px-16 xl:px-20">
           <div className="flex items-center gap-4 mb-6">
             <div className="w-8 h-px bg-ember" />
-            <span className="text-[11px] tracking-[0.3em] uppercase text-zinc-600 font-[family-name:var(--font-mono)]">
+            <span className="text-[11px] tracking-[0.3em] uppercase text-zinc-600">
               01
             </span>
           </div>
@@ -205,7 +205,7 @@ export default async function CaseDetailPage({
         <div className="relative mx-auto max-w-[1800px] px-6 sm:px-10 lg:px-16 xl:px-20">
           <div className="flex items-center gap-4 mb-6">
             <div className="w-8 h-px bg-ember" />
-            <span className="text-[11px] tracking-[0.3em] uppercase text-zinc-400 font-[family-name:var(--font-mono)]">
+            <span className="text-[11px] tracking-[0.3em] uppercase text-zinc-400">
               02
             </span>
           </div>
@@ -223,7 +223,7 @@ export default async function CaseDetailPage({
         <div className="mx-auto max-w-[1800px] px-6 sm:px-10 lg:px-16 xl:px-20">
           <div className="flex items-center gap-4 mb-6">
             <div className="w-8 h-px bg-ember" />
-            <span className="text-[11px] tracking-[0.3em] uppercase text-zinc-600 font-[family-name:var(--font-mono)]">
+            <span className="text-[11px] tracking-[0.3em] uppercase text-zinc-600">
               03
             </span>
           </div>
@@ -293,7 +293,7 @@ export default async function CaseDetailPage({
           <div className="mx-auto max-w-[1800px] px-6 sm:px-10 lg:px-16 xl:px-20">
             <div className="flex items-center gap-4 mb-8">
               <div className="w-8 h-px bg-ember" />
-              <span className="text-[11px] tracking-[0.3em] uppercase text-zinc-600 font-[family-name:var(--font-mono)]">
+              <span className="text-[11px] tracking-[0.3em] uppercase text-zinc-600">
                 {tCases("breadcrumb")}
               </span>
             </div>
@@ -314,7 +314,7 @@ export default async function CaseDetailPage({
                     />
                     <div className="absolute inset-0 bg-gradient-to-t from-zinc-950 via-zinc-950/30 to-transparent" />
                     <div className="absolute bottom-0 left-0 right-0 p-6">
-                      <span className="text-[11px] tracking-[0.2em] uppercase text-ember font-[family-name:var(--font-mono)]">
+                      <span className="text-xs font-semibold tracking-[0.1em] uppercase text-zinc-300">
                         {t(`items.${otherSlug}.client`)}
                       </span>
                       <h3 className="mt-1 text-base font-semibold text-white leading-tight font-[family-name:var(--font-display)] tracking-tight">
@@ -360,7 +360,7 @@ export default async function CaseDetailPage({
             </Link>
             <a
               href="tel:+4548764040"
-              className="inline-flex items-center justify-center gap-3 border border-zinc-600 hover:border-zinc-400 px-8 py-4 text-sm font-semibold tracking-wide text-zinc-300 hover:text-white transition-all font-[family-name:var(--font-mono)]"
+              className="inline-flex items-center justify-center gap-3 border border-zinc-600 hover:border-zinc-400 px-8 py-4 text-sm font-semibold tracking-wide text-zinc-300 hover:text-white transition-all"
             >
               +45 4876 4040
             </a>

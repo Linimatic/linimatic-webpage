@@ -175,8 +175,8 @@ export function Header() {
                           <Link
                             href="/services"
                             role="menuitem"
-                            className={`flex items-center justify-between px-4 py-2.5 text-sm font-medium text-ember rounded-sm transition-colors ${
-                              scrolled ? "hover:bg-zinc-50" : "hover:bg-zinc-800"
+                            className={`flex items-center justify-between px-4 py-2.5 text-sm font-semibold rounded-sm transition-colors ${
+                              scrolled ? "text-zinc-900 hover:bg-zinc-50" : "text-white hover:bg-zinc-800"
                             }`}
                           >
                             {t("allServices")}
@@ -244,7 +244,7 @@ export function Header() {
                 >
                   {t(`nav.${item.key}`)}
                   {item.key === "jobs" && jobCount > 0 && (
-                    <span className="inline-flex items-center justify-center min-w-[18px] h-[18px] px-1 text-[10px] font-bold leading-none text-zinc-950 bg-ember rounded-sm font-[family-name:var(--font-mono)]">
+                    <span className="inline-flex items-center justify-center min-w-[18px] h-[18px] px-1 text-[10px] font-bold leading-none text-zinc-950 bg-ember rounded-sm">
                       {jobCount}
                     </span>
                   )}
@@ -267,7 +267,7 @@ export function Header() {
               ))}
             </div>
             {/* Phone only where there is room left over next to the full nav */}
-            <a href="tel:+4548764040" className={`hidden min-[1800px]:block text-[13px] tracking-wide transition-colors font-[family-name:var(--font-mono)] ${
+            <a href="tel:+4548764040" className={`hidden min-[1800px]:block text-[13px] tracking-wide transition-colors ${
               scrolled ? "text-zinc-600 hover:text-zinc-700" : "text-zinc-400 hover:text-white"
             }`}>
               {t("phone")}
@@ -314,7 +314,7 @@ export function Header() {
               >
                 {t(`nav.${item.key}`)}
                 {item.key === "jobs" && jobCount > 0 && (
-                  <span className="inline-flex items-center justify-center min-w-[18px] h-[18px] px-1 text-[10px] font-bold leading-none text-zinc-950 bg-ember rounded-sm font-[family-name:var(--font-mono)]">
+                  <span className="inline-flex items-center justify-center min-w-[18px] h-[18px] px-1 text-[10px] font-bold leading-none text-zinc-950 bg-ember rounded-sm">
                     {jobCount}
                   </span>
                 )}
@@ -323,7 +323,7 @@ export function Header() {
             {/* Phone — the bar only shows it on very wide screens, so it belongs here */}
             <a
               href="tel:+4548764040"
-              className="flex items-center gap-2 px-4 py-3 text-base font-medium text-zinc-300 hover:text-white hover:bg-zinc-900 transition-colors font-[family-name:var(--font-mono)]"
+              className="flex items-center gap-2 px-4 py-3 text-base font-medium text-zinc-300 hover:text-white hover:bg-zinc-900 transition-colors"
               onClick={() => setMobileOpen(false)}
             >
               {t("phone")}

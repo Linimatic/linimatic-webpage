@@ -1505,7 +1505,7 @@
     "intro": "Hos Linimatic arbejder vi løbende på at reducere vores CO2-aftryk gennem effektiv produktion, solceller og ansvarlig ressourceforvaltning. Denne side opdateres løbende med konkrete tal og initiativer.",
     "dataLabel": "Udvikling i CO2-udledning",
     "unit": "TON CO2e",
-    "note": "Tallene dækker virksomhedens samlede drift og er lokationsbaserede for scope 1, 2 og 3. Cirka 15% af vores elforbrug kommer fra egne solceller."
+    "note": "Tallene dækker virksomhedens samlede drift og er lokationsbaserede for scope 1, 2 og 3. Cirka 15% af vores elforbrug kommer fra egne solceller. Alle år er genberegnet i 2026 efter samme metode, så de kan sammenlignes. Udledningen følger i høj grad den mængde zink, vi køber."
   },
   "codeOfConductPage": {
     "eyebrow": "Etik og ansvarlighed",

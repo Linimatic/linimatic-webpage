@@ -38,7 +38,9 @@ const SERVICE_META: Record<
 > = {
   prototyping: {
     relatedServices: ["die-casting", "surface-treatment"],
-    image: "/images/services/design-simulation.jpg",
+    image: "/images/services/prototyping-cad-simulation.jpg",
+    // Wide photo in a near-square slot: keep both screens in view.
+    position: "60% center",
   },
   "die-casting": {
     relatedServices: ["post-processing", "surface-treatment", "quality"],
@@ -247,7 +249,7 @@ export default async function ServiceDetailPage({
                 ) : (
                   <Image
                     src={meta.image}
-                    alt={t("title")}
+                    alt={t.has("imageAlt") ? t("imageAlt") : t("title")}
                     fill
                     priority
                     className={

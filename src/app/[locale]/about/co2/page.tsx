@@ -25,10 +25,10 @@ export function generateStaticParams() {
 }
 
 const co2Data: { year: number; value: number }[] = [
-  { year: 2022, value: 1446 },
-  { year: 2023, value: 1431 },
-  { year: 2024, value: 1430 },
-  { year: 2025, value: 1254 },
+  { year: 2022, value: 2469 },
+  { year: 2023, value: 1964 },
+  { year: 2024, value: 1921 },
+  { year: 2025, value: 1645 },
 ];
 
 export default async function Co2Page({
